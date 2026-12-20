@@ -48,7 +48,7 @@
     "dividendYield": 1.17,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1084316472638.0,
-    "volume": 14724348,
+    "volume": 14759477,
     "isHighRisk": false,
     "expenseRatio": 0.03,
     "topHoldings": [
@@ -74,7 +74,7 @@
     "dividendYield": 1.11,
     "dividendCycle": "QUARTERLY",
     "marketCap": 756508960857.0,
-    "volume": 99706827,
+    "volume": 101760998,
     "isHighRisk": false,
     "expenseRatio": 0.09,
     "topHoldings": [
@@ -120,7 +120,7 @@
     "dividendYield": 1.34,
     "dividendCycle": "QUARTERLY",
     "marketCap": 516342438658.0,
-    "volume": 80539882,
+    "volume": 83990870,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -140,7 +140,7 @@
     "dividendYield": 2.19,
     "dividendCycle": "QUARTERLY",
     "marketCap": 807916080923.0,
-    "volume": 14387812,
+    "volume": 14528431,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -160,7 +160,7 @@
     "dividendYield": 2.85,
     "dividendCycle": "QUARTERLY",
     "marketCap": 629464815334.0,
-    "volume": 36569516,
+    "volume": 36945233,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -220,7 +220,7 @@
     "dividendYield": 2.12,
     "dividendCycle": "QUARTERLY",
     "marketCap": 611721611693.0,
-    "volume": 15958638,
+    "volume": 16462964,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -240,7 +240,7 @@
     "dividendYield": 2.53,
     "dividendCycle": "QUARTERLY",
     "marketCap": 403943246162.0,
-    "volume": 25947878,
+    "volume": 26110384,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -300,7 +300,7 @@
     "dividendYield": 3.62,
     "dividendCycle": "QUARTERLY",
     "marketCap": 394204627561.0,
-    "volume": 20649709,
+    "volume": 20963211,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -309,7 +309,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 96.2
+    "popularityScore": 96.4
   },
   {
     "ticker": "032830",
@@ -349,7 +349,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 96.0
+    "popularityScore": 95.9
   },
   {
     "ticker": "035420",
@@ -369,7 +369,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 96.0
+    "popularityScore": 95.9
   },
   {
     "ticker": "329180",
@@ -400,7 +400,7 @@
     "dividendYield": 2.28,
     "dividendCycle": "QUARTERLY",
     "marketCap": 401711640042.0,
-    "volume": 40499857,
+    "volume": 40582988,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -420,7 +420,7 @@
     "dividendYield": 2.09,
     "dividendCycle": "QUARTERLY",
     "marketCap": 274039717768.0,
-    "volume": 28591045,
+    "volume": 28978376,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -500,7 +500,7 @@
     "dividendYield": 2.56,
     "dividendCycle": "QUARTERLY",
     "marketCap": 504071141982.0,
-    "volume": 11176664,
+    "volume": 11191525,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -509,7 +509,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 95.5
+    "popularityScore": 95.3
   },
   {
     "ticker": "BAC",
@@ -520,7 +520,7 @@
     "dividendYield": 2.78,
     "dividendCycle": "QUARTERLY",
     "marketCap": 321273731319.0,
-    "volume": 85892448,
+    "volume": 87180627,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -529,7 +529,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 95.0
+    "popularityScore": 95.1
+  },
+  {
+    "ticker": "MRK",
+    "name": "머크 앤 코",
+    "market": "US",
+    "price": 136.02,
+    "dpsTtm": 3.52,
+    "dividendYield": 2.55,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 335322718482.0,
+    "volume": 20808328,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 93.7
   },
   {
     "ticker": "005490",
@@ -560,7 +580,7 @@
     "dividendYield": 2.82,
     "dividendCycle": "QUARTERLY",
     "marketCap": 331486516453.0,
-    "volume": 8580405,
+    "volume": 8723014,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -570,26 +590,6 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 93.6
-  },
-  {
-    "ticker": "MRK",
-    "name": "머크 앤 코",
-    "market": "US",
-    "price": 136.02,
-    "dpsTtm": 3.52,
-    "dividendYield": 2.55,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 335322718482.0,
-    "volume": 19712453,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 93.5
   },
   {
     "ticker": "000810",
@@ -612,26 +612,6 @@
     "popularityScore": 93.4
   },
   {
-    "ticker": "AMGN",
-    "name": "암젠",
-    "market": "US",
-    "price": 475.54,
-    "dpsTtm": 10.56,
-    "dividendYield": 2.24,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 257225049955.0,
-    "volume": 8831986,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 93.4
-  },
-  {
     "ticker": "UNH",
     "name": "유나이티드헬스 그룹",
     "market": "US",
@@ -640,7 +620,27 @@
     "dividendYield": 2.66,
     "dividendCycle": "QUARTERLY",
     "marketCap": 311170732348.0,
-    "volume": 8580403,
+    "volume": 8643579,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 93.3
+  },
+  {
+    "ticker": "AMGN",
+    "name": "암젠",
+    "market": "US",
+    "price": 475.54,
+    "dpsTtm": 10.56,
+    "dividendYield": 2.24,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 257225049955.0,
+    "volume": 8834437,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -660,7 +660,7 @@
     "dividendYield": 1.14,
     "dividendCycle": "QUARTERLY",
     "marketCap": 261336608713.0,
-    "volume": 6078690,
+    "volume": 6136080,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -800,7 +800,7 @@
     "dividendYield": 2.46,
     "dividendCycle": "QUARTERLY",
     "marketCap": 237358587042.0,
-    "volume": 4002556,
+    "volume": 4032158,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -809,7 +809,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 91.3
+    "popularityScore": 91.2
   },
   {
     "ticker": "011200",
@@ -829,7 +829,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 90.9
+    "popularityScore": 90.8
   },
   {
     "ticker": "VZ",
@@ -840,7 +840,7 @@
     "dividendYield": 5.84,
     "dividendCycle": "QUARTERLY",
     "marketCap": 207685822617.0,
-    "volume": 71884570,
+    "volume": 71930052,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -849,7 +849,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 90.9
+    "popularityScore": 90.8
   },
   {
     "ticker": "102110",
@@ -880,7 +880,7 @@
     "dividendYield": 4.34,
     "dividendCycle": "QUARTERLY",
     "marketCap": 189925225992.0,
-    "volume": 28294744,
+    "volume": 28304554,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -929,7 +929,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 90.0
+    "popularityScore": 89.9
   },
   {
     "ticker": "GILD",
@@ -940,7 +940,7 @@
     "dividendYield": 2.12,
     "dividendCycle": "QUARTERLY",
     "marketCap": 194187413408.0,
-    "volume": 20088252,
+    "volume": 20601894,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -949,7 +949,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 89.7
+    "popularityScore": 89.9
   },
   {
     "ticker": "MS",
@@ -960,7 +960,7 @@
     "dividendYield": 2.74,
     "dividendCycle": "QUARTERLY",
     "marketCap": 262919608532.0,
-    "volume": 12877770,
+    "volume": 13155164,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -980,7 +980,7 @@
     "dividendYield": 2.19,
     "dividendCycle": "QUARTERLY",
     "marketCap": 180669500000.0,
-    "volume": 23772221,
+    "volume": 23872016,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -989,7 +989,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 89.6
+    "popularityScore": 89.4
   },
   {
     "ticker": "003550",
@@ -1060,7 +1060,7 @@
     "dividendYield": 3.58,
     "dividendCycle": "QUARTERLY",
     "marketCap": 282023149511.0,
-    "volume": 8855320,
+    "volume": 8863412,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1069,7 +1069,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 88.7
+    "popularityScore": 88.6
   },
   {
     "ticker": "ACN",
@@ -1080,7 +1080,7 @@
     "dividendYield": 3.2,
     "dividendCycle": "QUARTERLY",
     "marketCap": 149121513086.0,
-    "volume": 22959016,
+    "volume": 23013843,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1100,7 +1100,7 @@
     "dividendYield": 2.76,
     "dividendCycle": "QUARTERLY",
     "marketCap": 199454768654.0,
-    "volume": 8026636,
+    "volume": 8211438,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1109,7 +1109,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 88.0
+    "popularityScore": 87.8
   },
   {
     "ticker": "WFC",
@@ -1120,7 +1120,7 @@
     "dividendYield": 2.6,
     "dividendCycle": "QUARTERLY",
     "marketCap": 235345064853.0,
-    "volume": 27592213,
+    "volume": 28213057,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1140,7 +1140,7 @@
     "dividendYield": 2.48,
     "dividendCycle": "QUARTERLY",
     "marketCap": 182800288000.0,
-    "volume": 22419609,
+    "volume": 22437002,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1192,26 +1192,6 @@
     "popularityScore": 86.8
   },
   {
-    "ticker": "TMUS",
-    "name": "T-모바일 US",
-    "market": "US",
-    "price": 164.96,
-    "dpsTtm": 4.68,
-    "dividendYield": 2.99,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 174737603312.0,
-    "volume": 14331435,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 86.2
-  },
-  {
     "ticker": "010130",
     "name": "고려아연",
     "market": "KR",
@@ -1221,6 +1201,26 @@
     "dividendCycle": "ANNUAL",
     "marketCap": 20497255558000.0,
     "volume": 12473,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 86.1
+  },
+  {
+    "ticker": "TMUS",
+    "name": "T-모바일 US",
+    "market": "US",
+    "price": 164.96,
+    "dpsTtm": 4.68,
+    "dividendYield": 2.99,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 174737603312.0,
+    "volume": 14989712,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1289,26 +1289,6 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 85.7
-  },
-  {
-    "ticker": "BLK",
-    "name": "블랙록",
-    "market": "US",
-    "price": 1106.31,
-    "dpsTtm": 22.92,
-    "dividendYield": 2.1,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 179255794296.0,
-    "volume": 1962523,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
     "popularityScore": 85.6
   },
   {
@@ -1332,6 +1312,26 @@
     "popularityScore": 85.4
   },
   {
+    "ticker": "BLK",
+    "name": "블랙록",
+    "market": "US",
+    "price": 1106.31,
+    "dpsTtm": 22.92,
+    "dividendYield": 2.1,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 179255794296.0,
+    "volume": 1962951,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 84.9
+  },
+  {
     "ticker": "ABT",
     "name": "애보트 래보라토리",
     "market": "US",
@@ -1340,7 +1340,7 @@
     "dividendYield": 2.58,
     "dividendCycle": "QUARTERLY",
     "marketCap": 181732632193.0,
-    "volume": 17448722,
+    "volume": 17500889,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1350,6 +1350,26 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 84.6
+  },
+  {
+    "ticker": "PFE",
+    "name": "화이자",
+    "market": "US",
+    "price": 25.79,
+    "dpsTtm": 1.72,
+    "dividendYield": 6.61,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 146999227774.0,
+    "volume": 97801809,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 84.5
   },
   {
     "ticker": "078930",
@@ -1369,47 +1389,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 84.5
-  },
-  {
-    "ticker": "T",
-    "name": "AT&T",
-    "market": "US",
-    "price": 23.62,
-    "dpsTtm": 1.11,
-    "dividendYield": 4.88,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 159115502487.0,
-    "volume": 94309835,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 84.5
-  },
-  {
-    "ticker": "PFE",
-    "name": "화이자",
-    "market": "US",
-    "price": 25.79,
-    "dpsTtm": 1.72,
-    "dividendYield": 6.61,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 146999227774.0,
-    "volume": 97587883,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 84.5
+    "popularityScore": 84.4
   },
   {
     "ticker": "148020",
@@ -1429,7 +1409,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 84.4
+    "popularityScore": 84.3
   },
   {
     "ticker": "039490",
@@ -1449,7 +1429,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 84.4
+    "popularityScore": 84.3
+  },
+  {
+    "ticker": "T",
+    "name": "AT&T",
+    "market": "US",
+    "price": 23.62,
+    "dpsTtm": 1.11,
+    "dividendYield": 4.88,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 159115502487.0,
+    "volume": 94358678,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 84.2
   },
   {
     "ticker": "COP",
@@ -1460,7 +1460,7 @@
     "dividendYield": 2.72,
     "dividendCycle": "QUARTERLY",
     "marketCap": 153478913749.0,
-    "volume": 17467883,
+    "volume": 17470172,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1469,7 +1469,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 84.2
+    "popularityScore": 84.0
   },
   {
     "ticker": "005940",
@@ -1489,7 +1489,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 84.0
+    "popularityScore": 83.9
   },
   {
     "ticker": "016360",
@@ -1509,7 +1509,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 84.0
+    "popularityScore": 83.9
   },
   {
     "ticker": "032640",
@@ -1549,26 +1549,6 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 83.2
-  },
-  {
-    "ticker": "021240",
-    "name": "코웨이",
-    "market": "KR",
-    "price": 97800.0,
-    "dpsTtm": 4057.0,
-    "dividendYield": 4.18,
-    "dividendCycle": "ANNUAL",
-    "marketCap": 6858607691400.0,
-    "volume": 179415,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
     "popularityScore": 83.1
   },
   {
@@ -1581,6 +1561,26 @@
     "dividendCycle": "ANNUAL",
     "marketCap": 10281945417350.0,
     "volume": 542306,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 83.0
+  },
+  {
+    "ticker": "021240",
+    "name": "코웨이",
+    "market": "KR",
+    "price": 97800.0,
+    "dpsTtm": 4057.0,
+    "dividendYield": 4.18,
+    "dividendCycle": "ANNUAL",
+    "marketCap": 6858607691400.0,
+    "volume": 179415,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1666,7 +1666,7 @@
     "dividendYield": 2.04,
     "dividendCycle": "QUARTERLY",
     "marketCap": 167531077279.0,
-    "volume": 5447997,
+    "volume": 5448433,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1686,7 +1686,7 @@
     "dividendYield": 3.07,
     "dividendCycle": "QUARTERLY",
     "marketCap": 172482449470.0,
-    "volume": 16970474,
+    "volume": 16981185,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1695,7 +1695,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 81.9
+    "popularityScore": 81.6
   },
   {
     "ticker": "BX",
@@ -1706,7 +1706,7 @@
     "dividendYield": 4.53,
     "dividendCycle": "QUARTERLY",
     "marketCap": 135812638191.0,
-    "volume": 16747151,
+    "volume": 16925215,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1715,7 +1715,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 80.9
+    "popularityScore": 81.0
+  },
+  {
+    "ticker": "LMT",
+    "name": "록히드 마틴",
+    "market": "US",
+    "price": 601.16,
+    "dpsTtm": 14.4,
+    "dividendYield": 2.47,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 138870749382.0,
+    "volume": 2365590,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 80.1
   },
   {
     "ticker": "271560",
@@ -1738,26 +1758,6 @@
     "popularityScore": 79.6
   },
   {
-    "ticker": "LMT",
-    "name": "록히드 마틴",
-    "market": "US",
-    "price": 601.16,
-    "dpsTtm": 14.4,
-    "dividendYield": 2.47,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 138870749382.0,
-    "volume": 2266556,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 79.4
-  },
-  {
     "ticker": "ADP",
     "name": "오토매틱 데이터 프로세싱",
     "market": "US",
@@ -1766,7 +1766,7 @@
     "dividendYield": 2.48,
     "dividendCycle": "QUARTERLY",
     "marketCap": 122778078541.0,
-    "volume": 5802607,
+    "volume": 5802840,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1775,7 +1775,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 79.4
+    "popularityScore": 79.3
   },
   {
     "ticker": "241560",
@@ -1798,15 +1798,15 @@
     "popularityScore": 78.7
   },
   {
-    "ticker": "MO",
-    "name": "알트리아그룹",
+    "ticker": "MDT",
+    "name": "메드트로닉",
     "market": "US",
-    "price": 76.39,
-    "dpsTtm": 4.44,
-    "dividendYield": 5.86,
+    "price": 93.21,
+    "dpsTtm": 2.88,
+    "dividendYield": 3.08,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 127069945937.0,
-    "volume": 18112408,
+    "marketCap": 114312310574.0,
+    "volume": 24001727,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1815,7 +1815,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 78.4
+    "popularityScore": 78.5
+  },
+  {
+    "ticker": "MO",
+    "name": "알트리아그룹",
+    "market": "US",
+    "price": 76.39,
+    "dpsTtm": 4.44,
+    "dividendYield": 5.86,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 127069945937.0,
+    "volume": 18446546,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 78.3
   },
   {
     "ticker": "360200",
@@ -1835,27 +1855,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 78.1
-  },
-  {
-    "ticker": "MDT",
-    "name": "메드트로닉",
-    "market": "US",
-    "price": 93.21,
-    "dpsTtm": 2.88,
-    "dividendYield": 3.08,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 114312310574.0,
-    "volume": 22624550,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 77.9
+    "popularityScore": 78.0
   },
   {
     "ticker": "SHEL",
@@ -1866,7 +1866,7 @@
     "dividendYield": 3.34,
     "dividendCycle": "QUARTERLY",
     "marketCap": 263689233224.0,
-    "volume": 5042744,
+    "volume": 5055763,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1886,7 +1886,7 @@
     "dividendYield": 2.45,
     "dividendCycle": "QUARTERLY",
     "marketCap": 119573688000.0,
-    "volume": 16820125,
+    "volume": 16836027,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -1915,7 +1915,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 77.1
+    "popularityScore": 77.0
   },
   {
     "ticker": "005385",
@@ -1955,27 +1955,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 76.7
-  },
-  {
-    "ticker": "PLD",
-    "name": "프로로지스",
-    "market": "US",
-    "price": 128.86,
-    "dpsTtm": 4.28,
-    "dividendYield": 3.32,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 122490463730.0,
-    "volume": 9951264,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 76.7
+    "popularityScore": 76.6
   },
   {
     "ticker": "001040",
@@ -1987,6 +1967,26 @@
     "dividendCycle": "ANNUAL",
     "marketCap": 3495404360400.0,
     "volume": 89550,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 76.5
+  },
+  {
+    "ticker": "PLD",
+    "name": "프로로지스",
+    "market": "US",
+    "price": 128.86,
+    "dpsTtm": 4.28,
+    "dividendYield": 3.32,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 122490463730.0,
+    "volume": 10001145,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2046,7 +2046,7 @@
     "dividendYield": 4.71,
     "dividendCycle": "QUARTERLY",
     "marketCap": 112383838988.0,
-    "volume": 25987399,
+    "volume": 26902633,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2066,7 +2066,7 @@
     "dividendYield": 3.4,
     "dividendCycle": "QUARTERLY",
     "marketCap": 101091255594.0,
-    "volume": 24329115,
+    "volume": 24340216,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2075,33 +2075,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 75.7
-  },
-  {
-    "ticker": "VIG",
-    "name": "Vanguard Dividend Appreciation ETF",
-    "market": "US",
-    "price": 241.9,
-    "dpsTtm": 3.83,
-    "dividendYield": 1.6,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 114721037022.0,
-    "volume": 5679079,
-    "isHighRisk": false,
-    "expenseRatio": 0.06,
-    "topHoldings": [
-      "Microsoft",
-      "Apple",
-      "Broadcom",
-      "JPMorgan Chase",
-      "Exxon Mobil"
-    ],
-    "topHoldingsAvailable": true,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 75.4
+    "popularityScore": 75.5
   },
   {
     "ticker": "088980",
@@ -2132,7 +2106,7 @@
     "dividendYield": 3.17,
     "dividendCycle": "QUARTERLY",
     "marketCap": 281064959985.0,
-    "volume": 1704407,
+    "volume": 1704509,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2144,6 +2118,32 @@
     "popularityScore": 75.3
   },
   {
+    "ticker": "VIG",
+    "name": "Vanguard Dividend Appreciation ETF",
+    "market": "US",
+    "price": 241.9,
+    "dpsTtm": 3.83,
+    "dividendYield": 1.6,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 114721037022.0,
+    "volume": 5684637,
+    "isHighRisk": false,
+    "expenseRatio": 0.06,
+    "topHoldings": [
+      "Microsoft",
+      "Apple",
+      "Broadcom",
+      "JPMorgan Chase",
+      "Exxon Mobil"
+    ],
+    "topHoldingsAvailable": true,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 75.2
+  },
+  {
     "ticker": "IWM",
     "name": "iShares Russell 2000 ETF",
     "market": "US",
@@ -2152,7 +2152,7 @@
     "dividendYield": 1.11,
     "dividendCycle": "QUARTERLY",
     "marketCap": 74600076000.0,
-    "volume": 36583729,
+    "volume": 36855230,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -2192,7 +2192,7 @@
     "dividendYield": 2.32,
     "dividendCycle": "QUARTERLY",
     "marketCap": 122420655271.0,
-    "volume": 4976884,
+    "volume": 5034859,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2221,7 +2221,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 74.6
+    "popularityScore": 74.5
   },
   {
     "ticker": "036460",
@@ -2252,7 +2252,7 @@
     "dividendYield": 5.17,
     "dividendCycle": "QUARTERLY",
     "marketCap": 94527788638.0,
-    "volume": 75638950,
+    "volume": 77300474,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2272,7 +2272,7 @@
     "dividendYield": 3.13,
     "dividendCycle": "QUARTERLY",
     "marketCap": 122186512500.0,
-    "volume": 29679469,
+    "volume": 29809075,
     "isHighRisk": false,
     "expenseRatio": 0.06,
     "topHoldings": [
@@ -2288,26 +2288,6 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 73.8
-  },
-  {
-    "ticker": "PSX",
-    "name": "필립스 66",
-    "market": "US",
-    "price": 246.47,
-    "dpsTtm": 5.32,
-    "dividendYield": 2.2,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 96141135062.0,
-    "volume": 6577887,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 73.7
   },
   {
     "ticker": "004170",
@@ -2330,15 +2310,15 @@
     "popularityScore": 73.6
   },
   {
-    "ticker": "NVO",
-    "name": "노보 노디스크 ADR",
+    "ticker": "PSX",
+    "name": "필립스 66",
     "market": "US",
-    "price": 38.49,
-    "dpsTtm": 1.8,
-    "dividendYield": 4.47,
+    "price": 246.47,
+    "dpsTtm": 5.32,
+    "dividendYield": 2.2,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 128578928973.0,
-    "volume": 20026724,
+    "marketCap": 96141135062.0,
+    "volume": 6578788,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2347,7 +2327,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 73.3
+    "popularityScore": 73.5
+  },
+  {
+    "ticker": "NVO",
+    "name": "노보 노디스크 ADR",
+    "market": "US",
+    "price": 38.49,
+    "dpsTtm": 1.8,
+    "dividendYield": 4.47,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 128578928973.0,
+    "volume": 20178547,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 73.2
   },
   {
     "ticker": "BHP",
@@ -2358,7 +2358,7 @@
     "dividendYield": 4.67,
     "dividendCycle": "QUARTERLY",
     "marketCap": 188120120212.0,
-    "volume": 3832460,
+    "volume": 3832555,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2367,7 +2367,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 72.6
+    "popularityScore": 72.5
   },
   {
     "ticker": "481050",
@@ -2387,7 +2387,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 72.4
+    "popularityScore": 72.3
   },
   {
     "ticker": "029780",
@@ -2407,7 +2407,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 72.4
+    "popularityScore": 72.3
   },
   {
     "ticker": "028670",
@@ -2427,7 +2427,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 72.0
+    "popularityScore": 71.9
   },
   {
     "ticker": "HSBC",
@@ -2438,7 +2438,7 @@
     "dividendYield": 4.95,
     "dividendCycle": "QUARTERLY",
     "marketCap": 259940904604.0,
-    "volume": 2173003,
+    "volume": 2265426,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2458,7 +2458,7 @@
     "dividendYield": 3.32,
     "dividendCycle": "QUARTERLY",
     "marketCap": 106855877242.0,
-    "volume": 11033333,
+    "volume": 11033416,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2467,7 +2467,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 71.3
+    "popularityScore": 71.0
+  },
+  {
+    "ticker": "DUK",
+    "name": "듀크 에너지",
+    "market": "US",
+    "price": 125.48,
+    "dpsTtm": 4.34,
+    "dividendYield": 3.46,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 97837797108.0,
+    "volume": 9465199,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 71.0
   },
   {
     "ticker": "486290",
@@ -2490,26 +2510,6 @@
     "popularityScore": 70.9
   },
   {
-    "ticker": "DUK",
-    "name": "듀크 에너지",
-    "market": "US",
-    "price": 125.48,
-    "dpsTtm": 4.34,
-    "dividendYield": 3.46,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 97837797108.0,
-    "volume": 8725534,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 70.6
-  },
-  {
     "ticker": "INTU",
     "name": "인튜이트",
     "market": "US",
@@ -2518,7 +2518,7 @@
     "dividendYield": 2.01,
     "dividendCycle": "QUARTERLY",
     "marketCap": 73181248878.0,
-    "volume": 9233210,
+    "volume": 9234684,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2527,27 +2527,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 70.4
-  },
-  {
-    "ticker": "IJH",
-    "name": "iShares Core S&P Mid-Cap ETF",
-    "market": "US",
-    "price": 71.18,
-    "dpsTtm": 0.9,
-    "dividendYield": 1.31,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 119959654000.0,
-    "volume": 9742353,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 70.0
+    "popularityScore": 70.3
   },
   {
     "ticker": "KMB",
@@ -2558,7 +2538,7 @@
     "dividendYield": 5.01,
     "dividendCycle": "QUARTERLY",
     "marketCap": 63100588655.0,
-    "volume": 76403031,
+    "volume": 76404741,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2567,7 +2547,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 70.0
+    "popularityScore": 69.9
   },
   {
     "ticker": "UPS",
@@ -2578,7 +2558,7 @@
     "dividendYield": 6.01,
     "dividendCycle": "QUARTERLY",
     "marketCap": 93576483983.0,
-    "volume": 10972460,
+    "volume": 11207800,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2598,7 +2578,7 @@
     "dividendYield": 2.98,
     "dividendCycle": "QUARTERLY",
     "marketCap": 90152103429.0,
-    "volume": 18564705,
+    "volume": 18928742,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2647,7 +2627,47 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 69.5
+    "popularityScore": 69.4
+  },
+  {
+    "ticker": "IJH",
+    "name": "iShares Core S&P Mid-Cap ETF",
+    "market": "US",
+    "price": 71.18,
+    "dpsTtm": 0.9,
+    "dividendYield": 1.31,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 119959654000.0,
+    "volume": 9747597,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 69.3
+  },
+  {
+    "ticker": "RY",
+    "name": "로열 뱅크 오브 캐나다",
+    "market": "US",
+    "price": 178.78,
+    "dpsTtm": 5.3,
+    "dividendYield": 2.97,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 246038108680.0,
+    "volume": 808918,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 69.3
   },
   {
     "ticker": "282330",
@@ -2670,26 +2690,6 @@
     "popularityScore": 69.1
   },
   {
-    "ticker": "RY",
-    "name": "로열 뱅크 오브 캐나다",
-    "market": "US",
-    "price": 178.78,
-    "dpsTtm": 5.3,
-    "dividendYield": 2.97,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 246038108680.0,
-    "volume": 704919,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 68.9
-  },
-  {
     "ticker": "UL",
     "name": "유니레버 ADR",
     "market": "US",
@@ -2698,7 +2698,7 @@
     "dividendYield": 3.36,
     "dividendCycle": "QUARTERLY",
     "marketCap": 137640145425.0,
-    "volume": 5036238,
+    "volume": 5047295,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2707,27 +2707,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 68.9
-  },
-  {
-    "ticker": "AMT",
-    "name": "아메리칸 타워",
-    "market": "US",
-    "price": 198.26,
-    "dpsTtm": 7.16,
-    "dividendYield": 3.65,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 91945762414.0,
-    "volume": 5695318,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 68.6
+    "popularityScore": 68.7
   },
   {
     "ticker": "161510",
@@ -2750,6 +2730,26 @@
     "popularityScore": 68.4
   },
   {
+    "ticker": "AMT",
+    "name": "아메리칸 타워",
+    "market": "US",
+    "price": 198.26,
+    "dpsTtm": 7.16,
+    "dividendYield": 3.65,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 91945762414.0,
+    "volume": 5774060,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 68.4
+  },
+  {
     "ticker": "MMM",
     "name": "쓰리엠 (3M)",
     "market": "US",
@@ -2758,76 +2758,16 @@
     "dividendYield": 1.72,
     "dividendCycle": "QUARTERLY",
     "marketCap": 95817164907.0,
-    "volume": 5160205,
+    "volume": 5191316,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
     "topHoldingsAvailable": false,
     "isEtf": false,
     "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 68.3
-  },
-  {
-    "ticker": "IWD",
-    "name": "iShares Russell 1000 Value ETF",
-    "market": "US",
-    "price": 250.43,
-    "dpsTtm": 3.53,
-    "dividendYield": 1.53,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 82954937500.0,
-    "volume": 4675132,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 68.2
-  },
-  {
-    "ticker": "005850",
-    "name": "에스엘",
-    "market": "KR",
-    "price": 50800.0,
-    "dpsTtm": 2770.0,
-    "dividendYield": 5.41,
-    "dividendCycle": "ANNUAL",
-    "marketCap": 2359584816000.0,
-    "volume": 130681,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 68.1
-  },
-  {
-    "ticker": "MDLZ",
-    "name": "몬덜리즈 인터내셔널",
-    "market": "US",
-    "price": 63.11,
-    "dpsTtm": 2.08,
-    "dividendYield": 3.32,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 79887060099.0,
-    "volume": 21167838,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 68.1
   },
   {
     "ticker": "139130",
@@ -2850,15 +2790,15 @@
     "popularityScore": 68.0
   },
   {
-    "ticker": "PNC",
-    "name": "PNC 파이낸셜 서비스",
-    "market": "US",
-    "price": 199.09,
-    "dpsTtm": 8.0,
-    "dividendYield": 4.08,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 78994533812.0,
-    "volume": 6908848,
+    "ticker": "005850",
+    "name": "에스엘",
+    "market": "KR",
+    "price": 50800.0,
+    "dpsTtm": 2770.0,
+    "dividendYield": 5.41,
+    "dividendCycle": "ANNUAL",
+    "marketCap": 2359584816000.0,
+    "volume": 130681,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2868,6 +2808,66 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 68.0
+  },
+  {
+    "ticker": "IWD",
+    "name": "iShares Russell 1000 Value ETF",
+    "market": "US",
+    "price": 250.43,
+    "dpsTtm": 3.53,
+    "dividendYield": 1.53,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 82954937500.0,
+    "volume": 4682436,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 68.0
+  },
+  {
+    "ticker": "MDLZ",
+    "name": "몬덜리즈 인터내셔널",
+    "market": "US",
+    "price": 63.11,
+    "dpsTtm": 2.08,
+    "dividendYield": 3.32,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 79887060099.0,
+    "volume": 21229123,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 68.0
+  },
+  {
+    "ticker": "PNC",
+    "name": "PNC 파이낸셜 서비스",
+    "market": "US",
+    "price": 199.09,
+    "dpsTtm": 8.0,
+    "dividendYield": 4.08,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 78994533812.0,
+    "volume": 6914221,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 67.8
   },
   {
     "ticker": "111770",
@@ -2887,7 +2887,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 67.3
+    "popularityScore": 67.2
   },
   {
     "ticker": "TGT",
@@ -2898,7 +2898,7 @@
     "dividendYield": 2.84,
     "dividendCycle": "QUARTERLY",
     "marketCap": 75530971049.0,
-    "volume": 8455568,
+    "volume": 8459909,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2907,7 +2907,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 67.3
+    "popularityScore": 67.1
   },
   {
     "ticker": "030000",
@@ -2938,7 +2938,7 @@
     "dividendYield": 4.17,
     "dividendCycle": "QUARTERLY",
     "marketCap": 81650142430.0,
-    "volume": 20363711,
+    "volume": 20798169,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -2947,7 +2947,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 66.9
+    "popularityScore": 66.8
   },
   {
     "ticker": "035250",
@@ -2970,6 +2970,26 @@
     "popularityScore": 66.7
   },
   {
+    "ticker": "HON",
+    "name": "허니웰 인터내셔널",
+    "market": "US",
+    "price": 227.5,
+    "dpsTtm": 2.8,
+    "dividendYield": 1.27,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 72199062845.0,
+    "volume": 7153985,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 66.6
+  },
+  {
     "ticker": "105190",
     "name": "ACE 200",
     "market": "KR",
@@ -2987,7 +3007,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 66.6
+    "popularityScore": 66.5
   },
   {
     "ticker": "004990",
@@ -3007,27 +3027,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 66.5
-  },
-  {
-    "ticker": "HON",
-    "name": "허니웰 인터내셔널",
-    "market": "US",
-    "price": 227.5,
-    "dpsTtm": 2.8,
-    "dividendYield": 1.27,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 72199062845.0,
-    "volume": 7073061,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 66.5
+    "popularityScore": 66.4
   },
   {
     "ticker": "0177N0",
@@ -3058,7 +3058,7 @@
     "dividendYield": 1.45,
     "dividendCycle": "QUARTERLY",
     "marketCap": 100535358000.0,
-    "volume": 4811967,
+    "volume": 4812373,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -3067,7 +3067,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 66.2
+    "popularityScore": 66.1
   },
   {
     "ticker": "SCCO",
@@ -3078,7 +3078,7 @@
     "dividendYield": 3.08,
     "dividendCycle": "QUARTERLY",
     "marketCap": 121235912632.0,
-    "volume": 2499288,
+    "volume": 2499377,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3087,7 +3087,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 66.1
+    "popularityScore": 66.0
+  },
+  {
+    "ticker": "TD",
+    "name": "토론토 도미니언 은행",
+    "market": "US",
+    "price": 107.59,
+    "dpsTtm": 3.25,
+    "dividendYield": 3.04,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 174640088000.0,
+    "volume": 1477126,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 65.9
   },
   {
     "ticker": "CL",
@@ -3098,7 +3118,7 @@
     "dividendYield": 2.25,
     "dividendCycle": "QUARTERLY",
     "marketCap": 75676432838.0,
-    "volume": 12695329,
+    "volume": 12796281,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3107,27 +3127,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 65.7
-  },
-  {
-    "ticker": "TTE",
-    "name": "토탈에너지스",
-    "market": "US",
-    "price": 81.58,
-    "dpsTtm": 4.17,
-    "dividendYield": 5.16,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 186137554728.0,
-    "volume": 1364590,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 65.5
+    "popularityScore": 65.4
   },
   {
     "ticker": "383220",
@@ -3150,15 +3150,15 @@
     "popularityScore": 65.3
   },
   {
-    "ticker": "TD",
-    "name": "토론토 도미니언 은행",
+    "ticker": "EOG",
+    "name": "EOG 리소시스",
     "market": "US",
-    "price": 107.59,
-    "dpsTtm": 3.25,
-    "dividendYield": 3.04,
+    "price": 141.44,
+    "dpsTtm": 4.4,
+    "dividendYield": 3.17,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 174640088000.0,
-    "volume": 1198550,
+    "marketCap": 73334408643.0,
+    "volume": 9350845,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3170,6 +3170,26 @@
     "popularityScore": 65.2
   },
   {
+    "ticker": "TTE",
+    "name": "토탈에너지스",
+    "market": "US",
+    "price": 81.58,
+    "dpsTtm": 4.17,
+    "dividendYield": 5.16,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 186137554728.0,
+    "volume": 1365035,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 65.0
+  },
+  {
     "ticker": "251270",
     "name": "넷마블",
     "market": "KR",
@@ -3179,26 +3199,6 @@
     "dividendCycle": "ANNUAL",
     "marketCap": 2489039343000.0,
     "volume": 149089,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 64.9
-  },
-  {
-    "ticker": "EOG",
-    "name": "EOG 리소시스",
-    "market": "US",
-    "price": 141.44,
-    "dpsTtm": 4.4,
-    "dividendYield": 3.17,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 73334408643.0,
-    "volume": 8980016,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3227,7 +3227,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 64.8
+    "popularityScore": 64.7
   },
   {
     "ticker": "BTI",
@@ -3238,7 +3238,7 @@
     "dividendYield": 5.83,
     "dividendCycle": "QUARTERLY",
     "marketCap": 121892365578.0,
-    "volume": 3993614,
+    "volume": 3997999,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3248,26 +3248,6 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 64.2
-  },
-  {
-    "ticker": "SNY",
-    "name": "사노피 ADR",
-    "market": "US",
-    "price": 51.56,
-    "dpsTtm": 2.42,
-    "dividendYield": 4.68,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 122892578686.0,
-    "volume": 3462194,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 64.0
   },
   {
     "ticker": "007340",
@@ -3287,18 +3267,18 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 63.9
+    "popularityScore": 63.8
   },
   {
-    "ticker": "UBS",
-    "name": "UBS 그룹 AG",
+    "ticker": "SNY",
+    "name": "사노피 ADR",
     "market": "US",
-    "price": 42.62,
-    "dpsTtm": 1.09,
-    "dividendYield": 2.54,
+    "price": 51.56,
+    "dpsTtm": 2.42,
+    "dividendYield": 4.68,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 139700056090.0,
-    "volume": 3358887,
+    "marketCap": 122892578686.0,
+    "volume": 3464522,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3327,7 +3307,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 63.6
+    "popularityScore": 63.5
   },
   {
     "ticker": "284430",
@@ -3347,18 +3327,18 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 63.5
+    "popularityScore": 63.4
   },
   {
-    "ticker": "TM",
-    "name": "토요타자동차 ADR",
+    "ticker": "UBS",
+    "name": "UBS 그룹 AG",
     "market": "US",
-    "price": 206.25,
-    "dpsTtm": 6.26,
-    "dividendYield": 3.09,
+    "price": 42.62,
+    "dpsTtm": 1.09,
+    "dividendYield": 2.54,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 239751794081.0,
-    "volume": 313414,
+    "marketCap": 139700056090.0,
+    "volume": 3359303,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3387,7 +3367,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 63.0
+    "popularityScore": 62.9
   },
   {
     "ticker": "023530",
@@ -3418,7 +3398,7 @@
     "dividendYield": 1.39,
     "dividendCycle": "QUARTERLY",
     "marketCap": 106123729422.0,
-    "volume": 3486703,
+    "volume": 3486816,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -3428,6 +3408,26 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 62.9
+  },
+  {
+    "ticker": "TM",
+    "name": "토요타자동차 ADR",
+    "market": "US",
+    "price": 206.25,
+    "dpsTtm": 6.26,
+    "dividendYield": 3.09,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 239751794081.0,
+    "volume": 313499,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 62.8
   },
   {
     "ticker": "112610",
@@ -3447,7 +3447,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 62.8
+    "popularityScore": 62.7
   },
   {
     "ticker": "BP",
@@ -3458,7 +3458,7 @@
     "dividendYield": 4.92,
     "dividendCycle": "QUARTERLY",
     "marketCap": 109578272697.0,
-    "volume": 6278074,
+    "volume": 6279388,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3467,7 +3467,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 62.8
+    "popularityScore": 62.7
   },
   {
     "ticker": "192080",
@@ -3487,7 +3487,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 62.6
+    "popularityScore": 62.5
   },
   {
     "ticker": "069960",
@@ -3507,7 +3507,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 62.1
+    "popularityScore": 62.0
   },
   {
     "ticker": "XLF",
@@ -3518,7 +3518,7 @@
     "dividendYield": 1.52,
     "dividendCycle": "QUARTERLY",
     "marketCap": 50149051897.0,
-    "volume": 49908067,
+    "volume": 50291138,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -3527,7 +3527,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 61.9
+    "popularityScore": 61.6
   },
   {
     "ticker": "003690",
@@ -3547,7 +3547,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 61.4
+    "popularityScore": 61.3
   },
   {
     "ticker": "152100",
@@ -3565,26 +3565,6 @@
     "topHoldingsAvailable": false,
     "isEtf": true,
     "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 61.3
-  },
-  {
-    "ticker": "BUD",
-    "name": "안호이저부시 인베브 ADR",
-    "market": "US",
-    "price": 74.76,
-    "dpsTtm": 1.61,
-    "dividendYield": 2.16,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 129238377542.0,
-    "volume": 1616524,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 61.2
@@ -3607,7 +3587,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 61.1
+    "popularityScore": 61.0
+  },
+  {
+    "ticker": "BUD",
+    "name": "안호이저부시 인베브 ADR",
+    "market": "US",
+    "price": 74.76,
+    "dpsTtm": 1.61,
+    "dividendYield": 2.16,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 129238377542.0,
+    "volume": 1619485,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 60.8
   },
   {
     "ticker": "DLR",
@@ -3618,7 +3618,7 @@
     "dividendYield": 2.83,
     "dividendCycle": "QUARTERLY",
     "marketCap": 65393629049.0,
-    "volume": 6944544,
+    "volume": 7202102,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3627,27 +3627,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 60.6
-  },
-  {
-    "ticker": "ENB",
-    "name": "엔브리지",
-    "market": "US",
-    "price": 47.49,
-    "dpsTtm": 2.81,
-    "dividendYield": 6.09,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 105849895299.0,
-    "volume": 3947466,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 60.4
+    "popularityScore": 60.8
   },
   {
     "ticker": "MUFG",
@@ -3658,7 +3638,7 @@
     "dividendYield": 3.28,
     "dividendCycle": "QUARTERLY",
     "marketCap": 210345273896.0,
-    "volume": 2710501,
+    "volume": 2710544,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3668,6 +3648,66 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 60.3
+  },
+  {
+    "ticker": "ENB",
+    "name": "엔브리지",
+    "market": "US",
+    "price": 47.49,
+    "dpsTtm": 2.81,
+    "dividendYield": 6.09,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 105849895299.0,
+    "volume": 4149785,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 60.3
+  },
+  {
+    "ticker": "ITW",
+    "name": "일리노이 툴 웍스",
+    "market": "US",
+    "price": 273.67,
+    "dpsTtm": 6.88,
+    "dividendYield": 2.54,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 77777014000.0,
+    "volume": 2322714,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 60.2
+  },
+  {
+    "ticker": "KMI",
+    "name": "킨더 모건",
+    "market": "US",
+    "price": 32.53,
+    "dpsTtm": 1.19,
+    "dividendYield": 3.74,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 72467576399.0,
+    "volume": 23158931,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 60.2
   },
   {
     "ticker": "006120",
@@ -3687,27 +3727,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 60.2
-  },
-  {
-    "ticker": "ITW",
-    "name": "일리노이 툴 웍스",
-    "market": "US",
-    "price": 273.67,
-    "dpsTtm": 6.88,
-    "dividendYield": 2.54,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 77777014000.0,
-    "volume": 2313249,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 60.2
+    "popularityScore": 60.1
   },
   {
     "ticker": "004800",
@@ -3727,27 +3747,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 60.1
-  },
-  {
-    "ticker": "KMI",
-    "name": "킨더 모건",
-    "market": "US",
-    "price": 32.53,
-    "dpsTtm": 1.19,
-    "dividendYield": 3.74,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 72467576399.0,
-    "volume": 22898562,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 60.1
+    "popularityScore": 60.0
   },
   {
     "ticker": "AEP",
@@ -3758,7 +3758,7 @@
     "dividendYield": 3.14,
     "dividendCycle": "QUARTERLY",
     "marketCap": 67521264920.0,
-    "volume": 8045212,
+    "volume": 8045296,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3767,7 +3767,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 60.0
+    "popularityScore": 59.9
   },
   {
     "ticker": "CI",
@@ -3778,27 +3778,7 @@
     "dividendYield": 2.46,
     "dividendCycle": "QUARTERLY",
     "marketCap": 67119372338.0,
-    "volume": 3889819,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 59.6
-  },
-  {
-    "ticker": "SAN",
-    "name": "방코 산탄데르 ADR",
-    "market": "US",
-    "price": 10.83,
-    "dpsTtm": 0.29,
-    "dividendYield": 2.64,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 155096430000.0,
-    "volume": 6893857,
+    "volume": 3910681,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3810,15 +3790,15 @@
     "popularityScore": 59.5
   },
   {
-    "ticker": "SPG",
-    "name": "사이먼 프로퍼티 그룹",
+    "ticker": "SAN",
+    "name": "방코 산탄데르 ADR",
     "market": "US",
-    "price": 221.65,
-    "dpsTtm": 9.0,
-    "dividendYield": 4.06,
+    "price": 10.83,
+    "dpsTtm": 0.29,
+    "dividendYield": 2.64,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 71475522268.0,
-    "volume": 3197666,
+    "marketCap": 155096430000.0,
+    "volume": 6894026,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3827,7 +3807,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 58.8
+    "popularityScore": 59.1
+  },
+  {
+    "ticker": "SPG",
+    "name": "사이먼 프로퍼티 그룹",
+    "market": "US",
+    "price": 221.65,
+    "dpsTtm": 9.0,
+    "dividendYield": 4.06,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 71475522268.0,
+    "volume": 3242099,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 58.6
   },
   {
     "ticker": "CMI",
@@ -3838,7 +3838,7 @@
     "dividendYield": 2.02,
     "dividendCycle": "QUARTERLY",
     "marketCap": 59387625064.0,
-    "volume": 2693457,
+    "volume": 2693713,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -3847,7 +3847,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 58.8
+    "popularityScore": 58.6
   },
   {
     "ticker": "026960",
@@ -3907,26 +3907,6 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 58.5
-  },
-  {
-    "ticker": "RIO",
-    "name": "리오 틴토 ADR",
-    "market": "US",
-    "price": 76.69,
-    "dpsTtm": 4.65,
-    "dividendYield": 6.06,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 96268322697.0,
-    "volume": 2252763,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
     "popularityScore": 58.4
   },
   {
@@ -3947,27 +3927,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 58.3
-  },
-  {
-    "ticker": "NKE",
-    "name": "나이키",
-    "market": "US",
-    "price": 31.75,
-    "dpsTtm": 1.64,
-    "dividendYield": 4.82,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 47158555321.0,
-    "volume": 73363540,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 58.3
+    "popularityScore": 58.2
   },
   {
     "ticker": "XLV",
@@ -3978,7 +3938,7 @@
     "dividendYield": 1.43,
     "dividendCycle": "QUARTERLY",
     "marketCap": 45705596285.0,
-    "volume": 14453062,
+    "volume": 14544714,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -3988,6 +3948,46 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 58.1
+  },
+  {
+    "ticker": "NKE",
+    "name": "나이키",
+    "market": "US",
+    "price": 31.75,
+    "dpsTtm": 1.64,
+    "dividendYield": 4.82,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 47158555321.0,
+    "volume": 73806062,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 58.1
+  },
+  {
+    "ticker": "RIO",
+    "name": "리오 틴토 ADR",
+    "market": "US",
+    "price": 76.69,
+    "dpsTtm": 4.65,
+    "dividendYield": 6.06,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 96268322697.0,
+    "volume": 2274736,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 58.0
   },
   {
     "ticker": "031210",
@@ -4007,7 +4007,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 57.6
+    "popularityScore": 57.5
   },
   {
     "ticker": "329200",
@@ -4027,7 +4027,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 57.4
+    "popularityScore": 57.3
   },
   {
     "ticker": "001800",
@@ -4047,7 +4047,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 57.1
+    "popularityScore": 57.0
   },
   {
     "ticker": "EPD",
@@ -4058,7 +4058,7 @@
     "dividendYield": 6.18,
     "dividendCycle": "QUARTERLY",
     "marketCap": 79772813697.0,
-    "volume": 7439357,
+    "volume": 7440634,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4087,7 +4087,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 56.7
+    "popularityScore": 56.6
   },
   {
     "ticker": "001120",
@@ -4107,7 +4107,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 56.7
+    "popularityScore": 56.6
   },
   {
     "ticker": "226490",
@@ -4127,7 +4127,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 56.6
+    "popularityScore": 56.5
+  },
+  {
+    "ticker": "DIA",
+    "name": "State Street SPDR Dow Jones Indust Avg ETF Trust",
+    "market": "US",
+    "price": 495.34,
+    "dpsTtm": 7.25,
+    "dividendYield": 1.48,
+    "dividendCycle": "MONTHLY",
+    "marketCap": 44899037740.0,
+    "volume": 4760730,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 56.5
   },
   {
     "ticker": "453850",
@@ -4145,52 +4165,6 @@
     "topHoldingsAvailable": false,
     "isEtf": true,
     "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 56.5
-  },
-  {
-    "ticker": "VYM",
-    "name": "Vanguard High Dividend Yield ETF",
-    "market": "US",
-    "price": 157.88,
-    "dpsTtm": 3.75,
-    "dividendYield": 2.4,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 81017820947.0,
-    "volume": 1301986,
-    "isHighRisk": false,
-    "expenseRatio": 0.06,
-    "topHoldings": [
-      "Broadcom",
-      "JPMorgan Chase",
-      "Exxon Mobil",
-      "Johnson & Johnson",
-      "Procter & Gamble"
-    ],
-    "topHoldingsAvailable": true,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 56.4
-  },
-  {
-    "ticker": "BAM",
-    "name": "브룩필드 애셋 매니지먼트",
-    "market": "US",
-    "price": 50.42,
-    "dpsTtm": 2.01,
-    "dividendYield": 4.03,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 82610264043.0,
-    "volume": 3804153,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 56.4
@@ -4213,7 +4187,33 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 56.3
+    "popularityScore": 56.2
+  },
+  {
+    "ticker": "VYM",
+    "name": "Vanguard High Dividend Yield ETF",
+    "market": "US",
+    "price": 157.88,
+    "dpsTtm": 3.75,
+    "dividendYield": 2.4,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 81017820947.0,
+    "volume": 1302527,
+    "isHighRisk": false,
+    "expenseRatio": 0.06,
+    "topHoldings": [
+      "Broadcom",
+      "JPMorgan Chase",
+      "Exxon Mobil",
+      "Johnson & Johnson",
+      "Procter & Gamble"
+    ],
+    "topHoldingsAvailable": true,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 56.2
   },
   {
     "ticker": "280360",
@@ -4233,7 +4233,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 56.2
+    "popularityScore": 56.1
   },
   {
     "ticker": "XLE",
@@ -4244,7 +4244,7 @@
     "dividendYield": 2.6,
     "dividendCycle": "QUARTERLY",
     "marketCap": 37272938920.0,
-    "volume": 50079123,
+    "volume": 50207222,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -4256,24 +4256,64 @@
     "popularityScore": 56.0
   },
   {
-    "ticker": "DIA",
-    "name": "State Street SPDR Dow Jones Indust Avg ETF Trust",
+    "ticker": "CNQ",
+    "name": "캐나다 내추럴 리소시스",
     "market": "US",
-    "price": 495.34,
-    "dpsTtm": 7.25,
-    "dividendYield": 1.48,
-    "dividendCycle": "MONTHLY",
-    "marketCap": 44899037740.0,
-    "volume": 4377661,
+    "price": 44.43,
+    "dpsTtm": 1.73,
+    "dividendYield": 3.99,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 90474261150.0,
+    "volume": 3949673,
     "isHighRisk": false,
-    "expenseRatio": 0.25,
+    "expenseRatio": 0.0,
     "topHoldings": [],
     "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
+    "isEtf": false,
+    "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 55.8
+    "popularityScore": 56.0
+  },
+  {
+    "ticker": "BAM",
+    "name": "브룩필드 애셋 매니지먼트",
+    "market": "US",
+    "price": 50.42,
+    "dpsTtm": 2.01,
+    "dividendYield": 4.03,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 82610264043.0,
+    "volume": 3878285,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 56.0
+  },
+  {
+    "ticker": "APD",
+    "name": "에어 프로덕츠 앤 케미컬스",
+    "market": "US",
+    "price": 289.32,
+    "dpsTtm": 7.24,
+    "dividendYield": 2.51,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 64429884208.0,
+    "volume": 2441085,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 55.7
   },
   {
     "ticker": "011210",
@@ -4304,7 +4344,7 @@
     "dividendYield": 2.01,
     "dividendCycle": "QUARTERLY",
     "marketCap": 59843245614.0,
-    "volume": 14351995,
+    "volume": 14356053,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4313,47 +4353,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 55.6
-  },
-  {
-    "ticker": "CNQ",
-    "name": "캐나다 내추럴 리소시스",
-    "market": "US",
-    "price": 44.43,
-    "dpsTtm": 1.73,
-    "dividendYield": 3.99,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 90474261150.0,
-    "volume": 3687064,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 55.5
-  },
-  {
-    "ticker": "APD",
-    "name": "에어 프로덕츠 앤 케미컬스",
-    "market": "US",
-    "price": 289.32,
-    "dpsTtm": 7.24,
-    "dividendYield": 2.51,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 64429884208.0,
-    "volume": 2360601,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 55.5
+    "popularityScore": 55.4
   },
   {
     "ticker": "OKE",
@@ -4364,7 +4364,7 @@
     "dividendYield": 4.83,
     "dividendCycle": "QUARTERLY",
     "marketCap": 56576622216.0,
-    "volume": 10641295,
+    "volume": 10641959,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4373,7 +4373,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 55.5
+    "popularityScore": 55.4
   },
   {
     "ticker": "448330",
@@ -4393,7 +4393,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 55.4
+    "popularityScore": 55.3
   },
   {
     "ticker": "000240",
@@ -4433,7 +4433,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 54.3
+    "popularityScore": 54.2
   },
   {
     "ticker": "051600",
@@ -4453,7 +4453,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 54.2
+    "popularityScore": 54.1
   },
   {
     "ticker": "EQNR",
@@ -4464,7 +4464,7 @@
     "dividendYield": 4.19,
     "dividendCycle": "QUARTERLY",
     "marketCap": 94310223252.0,
-    "volume": 3246531,
+    "volume": 3257825,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4473,7 +4473,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 54.1
+    "popularityScore": 53.9
   },
   {
     "ticker": "SMFG",
@@ -4484,7 +4484,7 @@
     "dividendYield": 3.08,
     "dividendCycle": "QUARTERLY",
     "marketCap": 136512023853.0,
-    "volume": 2007074,
+    "volume": 2007106,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4493,7 +4493,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 53.6
+    "popularityScore": 53.5
+  },
+  {
+    "ticker": "CM",
+    "name": "캐내디언 임페리얼 뱅크 오브 커머스",
+    "market": "US",
+    "price": 103.03,
+    "dpsTtm": 3.56,
+    "dividendYield": 3.49,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 92791599810.0,
+    "volume": 1181320,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 53.2
   },
   {
     "ticker": "D",
@@ -4504,7 +4524,7 @@
     "dividendYield": 4.13,
     "dividendCycle": "QUARTERLY",
     "marketCap": 57506030180.0,
-    "volume": 10258555,
+    "volume": 10699140,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4513,7 +4533,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 53.1
+    "popularityScore": 53.2
   },
   {
     "ticker": "PSA",
@@ -4524,7 +4544,7 @@
     "dividendYield": 3.71,
     "dividendCycle": "QUARTERLY",
     "marketCap": 60546619648.0,
-    "volume": 1679904,
+    "volume": 1685846,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4533,27 +4553,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 52.9
-  },
-  {
-    "ticker": "B",
-    "name": "바릭 마이닝",
-    "market": "US",
-    "price": 34.64,
-    "dpsTtm": 0.7,
-    "dividendYield": 2.03,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 56415836382.0,
-    "volume": 19879264,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 52.9
+    "popularityScore": 52.8
   },
   {
     "ticker": "292150",
@@ -4573,7 +4573,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 52.8
+    "popularityScore": 52.7
   },
   {
     "ticker": "007070",
@@ -4593,7 +4593,47 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 52.8
+    "popularityScore": 52.7
+  },
+  {
+    "ticker": "BMO",
+    "name": "뱅크 오브 몬트리올",
+    "market": "US",
+    "price": 146.19,
+    "dpsTtm": 4.98,
+    "dividendYield": 3.41,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 100900338000.0,
+    "volume": 552884,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 52.6
+  },
+  {
+    "ticker": "B",
+    "name": "바릭 마이닝",
+    "market": "US",
+    "price": 34.64,
+    "dpsTtm": 0.7,
+    "dividendYield": 2.03,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 56415836382.0,
+    "volume": 20196508,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 52.6
   },
   {
     "ticker": "VB",
@@ -4604,7 +4644,7 @@
     "dividendYield": 1.3,
     "dividendCycle": "QUARTERLY",
     "marketCap": 78993540885.0,
-    "volume": 572134,
+    "volume": 578332,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -4613,7 +4653,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 52.6
+    "popularityScore": 52.3
   },
   {
     "ticker": "BBVA",
@@ -4624,7 +4664,7 @@
     "dividendYield": 5.0,
     "dividendCycle": "QUARTERLY",
     "marketCap": 122416502858.0,
-    "volume": 2244879,
+    "volume": 2244881,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4633,27 +4673,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 52.4
-  },
-  {
-    "ticker": "TFC",
-    "name": "트루이스트 파이낸셜",
-    "market": "US",
-    "price": 42.1,
-    "dpsTtm": 2.08,
-    "dividendYield": 4.97,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 50456362145.0,
-    "volume": 19023774,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 52.1
+    "popularityScore": 52.3
   },
   {
     "ticker": "XEL",
@@ -4664,7 +4684,7 @@
     "dividendYield": 3.06,
     "dividendCycle": "QUARTERLY",
     "marketCap": 50040531966.0,
-    "volume": 12162429,
+    "volume": 12167806,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4676,15 +4696,15 @@
     "popularityScore": 52.1
   },
   {
-    "ticker": "O",
-    "name": "리얼티 인컴",
+    "ticker": "TFC",
+    "name": "트루이스트 파이낸셜",
     "market": "US",
-    "price": 58.14,
-    "dpsTtm": 3.26,
-    "dividendYield": 5.55,
-    "dividendCycle": "MONTHLY",
-    "marketCap": 55290968371.0,
-    "volume": 11772807,
+    "price": 42.1,
+    "dpsTtm": 2.08,
+    "dividendYield": 4.97,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 50456362145.0,
+    "volume": 19333121,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4713,18 +4733,18 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 51.7
+    "popularityScore": 51.6
   },
   {
-    "ticker": "BMO",
-    "name": "뱅크 오브 몬트리올",
+    "ticker": "SU",
+    "name": "선코어 에너지",
     "market": "US",
-    "price": 146.19,
-    "dpsTtm": 4.98,
-    "dividendYield": 3.41,
+    "price": 66.05,
+    "dpsTtm": 1.85,
+    "dividendYield": 2.89,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 100900338000.0,
-    "volume": 463044,
+    "marketCap": 76038360524.0,
+    "volume": 2408548,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4734,6 +4754,26 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 51.5
+  },
+  {
+    "ticker": "O",
+    "name": "리얼티 인컴",
+    "market": "US",
+    "price": 58.14,
+    "dpsTtm": 3.26,
+    "dividendYield": 5.55,
+    "dividendCycle": "MONTHLY",
+    "marketCap": 55290968371.0,
+    "volume": 11780438,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 51.4
   },
   {
     "ticker": "298020",
@@ -4753,27 +4793,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 51.4
-  },
-  {
-    "ticker": "SU",
-    "name": "선코어 에너지",
-    "market": "US",
-    "price": 66.05,
-    "dpsTtm": 1.85,
-    "dividendYield": 2.89,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 76038360524.0,
-    "volume": 2230288,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 51.4
+    "popularityScore": 51.3
   },
   {
     "ticker": "MET",
@@ -4784,7 +4804,7 @@
     "dividendYield": 2.67,
     "dividendCycle": "QUARTERLY",
     "marketCap": 56132452213.0,
-    "volume": 7112828,
+    "volume": 7128966,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4793,7 +4813,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 51.4
+    "popularityScore": 51.3
   },
   {
     "ticker": "385540",
@@ -4813,7 +4833,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 51.2
+    "popularityScore": 51.1
   },
   {
     "ticker": "449180",
@@ -4833,7 +4853,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 51.2
+    "popularityScore": 51.1
   },
   {
     "ticker": "AFL",
@@ -4844,7 +4864,7 @@
     "dividendYield": 2.26,
     "dividendCycle": "QUARTERLY",
     "marketCap": 56202200228.0,
-    "volume": 5331711,
+    "volume": 5336153,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4853,7 +4873,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 51.2
+    "popularityScore": 51.1
   },
   {
     "ticker": "DVN",
@@ -4864,7 +4884,7 @@
     "dividendYield": 3.01,
     "dividendCycle": "QUARTERLY",
     "marketCap": 46648506708.0,
-    "volume": 25172578,
+    "volume": 25177351,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4873,7 +4893,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 51.2
+    "popularityScore": 51.1
   },
   {
     "ticker": "BDX",
@@ -4884,7 +4904,7 @@
     "dividendYield": 2.05,
     "dividendCycle": "QUARTERLY",
     "marketCap": 56475110435.0,
-    "volume": 2749947,
+    "volume": 2768206,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4893,7 +4913,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 51.0
+    "popularityScore": 50.9
+  },
+  {
+    "ticker": "OXY",
+    "name": "옥시덴털 페트롤리움",
+    "market": "US",
+    "price": 50.14,
+    "dpsTtm": 1.12,
+    "dividendYield": 2.27,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 50134722514.0,
+    "volume": 14591357,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 50.9
   },
   {
     "ticker": "KDP",
@@ -4904,7 +4944,7 @@
     "dividendYield": 2.81,
     "dividendCycle": "QUARTERLY",
     "marketCap": 47568132366.0,
-    "volume": 27014529,
+    "volume": 27069342,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4913,7 +4953,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 51.0
+    "popularityScore": 50.9
   },
   {
     "ticker": "MFG",
@@ -4924,7 +4964,7 @@
     "dividendYield": 2.37,
     "dividendCycle": "QUARTERLY",
     "marketCap": 110017992207.0,
-    "volume": 5643192,
+    "volume": 5643412,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -4933,27 +4973,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 50.7
-  },
-  {
-    "ticker": "CM",
-    "name": "캐내디언 임페리얼 뱅크 오브 커머스",
-    "market": "US",
-    "price": 103.03,
-    "dpsTtm": 3.56,
-    "dividendYield": 3.49,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 92791599810.0,
-    "volume": 803768,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 50.7
+    "popularityScore": 50.6
   },
   {
     "ticker": "017960",
@@ -4973,7 +4993,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 50.6
+    "popularityScore": 50.5
   },
   {
     "ticker": "494300",
@@ -4996,26 +5016,6 @@
     "popularityScore": 50.4
   },
   {
-    "ticker": "FANG",
-    "name": "다이아몬드백 에너지",
-    "market": "US",
-    "price": 169.85,
-    "dpsTtm": 4.43,
-    "dividendYield": 2.66,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 47416657794.0,
-    "volume": 5085189,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 50.4
-  },
-  {
     "ticker": "BKR",
     "name": "베이커 휴즈",
     "market": "US",
@@ -5024,7 +5024,7 @@
     "dividendYield": 2.01,
     "dividendCycle": "QUARTERLY",
     "marketCap": 46873303926.0,
-    "volume": 20397035,
+    "volume": 20444954,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5036,15 +5036,15 @@
     "popularityScore": 50.4
   },
   {
-    "ticker": "VTR",
-    "name": "벤타스",
+    "ticker": "FANG",
+    "name": "다이아몬드백 에너지",
     "market": "US",
-    "price": 89.71,
-    "dpsTtm": 2.08,
-    "dividendYield": 2.32,
+    "price": 169.85,
+    "dpsTtm": 4.43,
+    "dividendYield": 2.66,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 47440442200.0,
-    "volume": 9423165,
+    "marketCap": 47416657794.0,
+    "volume": 5178776,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5056,6 +5056,26 @@
     "popularityScore": 50.3
   },
   {
+    "ticker": "VTR",
+    "name": "벤타스",
+    "market": "US",
+    "price": 89.71,
+    "dpsTtm": 2.08,
+    "dividendYield": 2.32,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 47440442200.0,
+    "volume": 9423213,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 50.2
+  },
+  {
     "ticker": "XLP",
     "name": "State Street Consumer Staples Sel Sect SPDR ETF",
     "market": "US",
@@ -5064,13 +5084,33 @@
     "dividendYield": 2.5,
     "dividendCycle": "QUARTERLY",
     "marketCap": 15240427054.0,
-    "volume": 23230175,
+    "volume": 23638985,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
     "topHoldingsAvailable": false,
     "isEtf": true,
     "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 50.0
+  },
+  {
+    "ticker": "SRE",
+    "name": "셈프라 에너지",
+    "market": "US",
+    "price": 78.0,
+    "dpsTtm": 2.63,
+    "dividendYield": 3.34,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 51021328098.0,
+    "volume": 7751357,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 50.0
@@ -5084,7 +5124,7 @@
     "dividendYield": 5.17,
     "dividendCycle": "QUARTERLY",
     "marketCap": 47359559147.0,
-    "volume": 72366411,
+    "volume": 72796405,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5093,38 +5133,18 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 50.0
+    "popularityScore": 49.9
   },
   {
-    "ticker": "VMRK",
-    "name": "비브마크 레지덴셜",
+    "ticker": "BNS",
+    "name": "뱅크 오브 노바 스코샤",
     "market": "US",
-    "price": 65.72,
-    "dpsTtm": 2.81,
-    "dividendYield": 4.24,
+    "price": 78.76,
+    "dpsTtm": 3.2,
+    "dividendYield": 4.08,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 50919760377.0,
-    "volume": 9171602,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 49.8
-  },
-  {
-    "ticker": "OXY",
-    "name": "옥시덴털 페트롤리움",
-    "market": "US",
-    "price": 50.14,
-    "dpsTtm": 1.12,
-    "dividendYield": 2.27,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 50134722514.0,
-    "volume": 13306867,
+    "marketCap": 95316297199.0,
+    "volume": 918419,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5153,18 +5173,18 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 49.7
+    "popularityScore": 49.6
   },
   {
-    "ticker": "SRE",
-    "name": "셈프라 에너지",
+    "ticker": "MPLX",
+    "name": "MPLX Common Units",
     "market": "US",
-    "price": 78.0,
-    "dpsTtm": 2.63,
-    "dividendYield": 3.34,
+    "price": 56.78,
+    "dpsTtm": 4.84,
+    "dividendYield": 8.57,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 51021328098.0,
-    "volume": 7604621,
+    "marketCap": 57519675274.0,
+    "volume": 5960918,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5173,7 +5193,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 49.7
+    "popularityScore": 49.6
+  },
+  {
+    "ticker": "VMRK",
+    "name": "비브마크 레지덴셜",
+    "market": "US",
+    "price": 65.72,
+    "dpsTtm": 2.81,
+    "dividendYield": 4.24,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 50919760377.0,
+    "volume": 9182204,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 49.6
   },
   {
     "ticker": "001740",
@@ -5193,27 +5233,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 49.6
-  },
-  {
-    "ticker": "MPLX",
-    "name": "MPLX Common Units",
-    "market": "US",
-    "price": 56.78,
-    "dpsTtm": 4.84,
-    "dividendYield": 8.57,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 57519675274.0,
-    "volume": 5959923,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 49.6
+    "popularityScore": 49.5
   },
   {
     "ticker": "103140",
@@ -5233,7 +5253,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 49.4
+    "popularityScore": 49.3
   },
   {
     "ticker": "00680K",
@@ -5253,7 +5273,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 49.2
+    "popularityScore": 49.1
   },
   {
     "ticker": "000155",
@@ -5273,7 +5293,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 48.9
+    "popularityScore": 48.8
   },
   {
     "ticker": "CCEP",
@@ -5284,7 +5304,7 @@
     "dividendYield": 2.18,
     "dividendCycle": "QUARTERLY",
     "marketCap": 50895264856.0,
-    "volume": 4746044,
+    "volume": 4746122,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5293,7 +5313,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 48.9
+    "popularityScore": 48.8
   },
   {
     "ticker": "PBR",
@@ -5304,7 +5324,7 @@
     "dividendYield": 10.82,
     "dividendCycle": "QUARTERLY",
     "marketCap": 60021596096.0,
-    "volume": 13784273,
+    "volume": 13827982,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5324,7 +5344,7 @@
     "dividendYield": 2.63,
     "dividendCycle": "QUARTERLY",
     "marketCap": 49292645802.0,
-    "volume": 6112289,
+    "volume": 6151946,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5333,27 +5353,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 48.7
-  },
-  {
-    "ticker": "BNS",
-    "name": "뱅크 오브 노바 스코샤",
-    "market": "US",
-    "price": 78.76,
-    "dpsTtm": 3.2,
-    "dividendYield": 4.08,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 95316297199.0,
-    "volume": 678132,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 48.1
+    "popularityScore": 48.6
   },
   {
     "ticker": "237350",
@@ -5373,7 +5373,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 48.0
+    "popularityScore": 47.9
   },
   {
     "ticker": "498410",
@@ -5393,7 +5393,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 47.5
+    "popularityScore": 47.4
   },
   {
     "ticker": "018670",
@@ -5413,7 +5413,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 47.5
+    "popularityScore": 47.4
+  },
+  {
+    "ticker": "CNI",
+    "name": "커네디언 내셔널 레일웨이",
+    "market": "US",
+    "price": 118.79,
+    "dpsTtm": 2.56,
+    "dividendYield": 2.17,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 71238363000.0,
+    "volume": 1055369,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 47.1
   },
   {
     "ticker": "NTES",
@@ -5424,7 +5444,7 @@
     "dividendYield": 2.78,
     "dividendCycle": "QUARTERLY",
     "marketCap": 68581309041.0,
-    "volume": 1245252,
+    "volume": 1245274,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5433,7 +5453,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 47.5
+    "popularityScore": 47.1
   },
   {
     "ticker": "ING",
@@ -5444,7 +5464,7 @@
     "dividendYield": 5.44,
     "dividendCycle": "QUARTERLY",
     "marketCap": 79851096000.0,
-    "volume": 2756929,
+    "volume": 2757649,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5453,7 +5473,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 47.4
+    "popularityScore": 47.0
   },
   {
     "ticker": "EXC",
@@ -5464,7 +5484,7 @@
     "dividendYield": 3.88,
     "dividendCycle": "QUARTERLY",
     "marketCap": 44945563073.0,
-    "volume": 16794676,
+    "volume": 16844809,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5473,7 +5493,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 47.3
+    "popularityScore": 47.0
   },
   {
     "ticker": "006040",
@@ -5493,7 +5513,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 46.7
+    "popularityScore": 46.6
   },
   {
     "ticker": "438080",
@@ -5513,7 +5533,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 46.6
+    "popularityScore": 46.5
   },
   {
     "ticker": "395400",
@@ -5533,7 +5553,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 46.6
+    "popularityScore": 46.5
   },
   {
     "ticker": "466940",
@@ -5553,7 +5573,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 46.5
+    "popularityScore": 46.4
+  },
+  {
+    "ticker": "XLU",
+    "name": "State Street Utilities Select Sector SPDR ETF",
+    "market": "US",
+    "price": 42.97,
+    "dpsTtm": 1.21,
+    "dividendYield": 2.84,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 22827740310.0,
+    "volume": 23692538,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 46.4
   },
   {
     "ticker": "066575",
@@ -5573,38 +5613,18 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 46.3
+    "popularityScore": 46.2
   },
   {
-    "ticker": "XLU",
-    "name": "State Street Utilities Select Sector SPDR ETF",
+    "ticker": "TRP",
+    "name": "TC 에너지",
     "market": "US",
-    "price": 42.97,
-    "dpsTtm": 1.21,
-    "dividendYield": 2.84,
+    "price": 66.57,
+    "dpsTtm": 2.5,
+    "dividendYield": 3.88,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 22827740310.0,
-    "volume": 23499923,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 46.3
-  },
-  {
-    "ticker": "NGG",
-    "name": "내셔널 그리드 ADR",
-    "market": "US",
-    "price": 79.55,
-    "dpsTtm": 3.32,
-    "dividendYield": 4.18,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 79979294677.0,
-    "volume": 754295,
+    "marketCap": 69365940000.0,
+    "volume": 1730441,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5613,7 +5633,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 46.3
+    "popularityScore": 46.1
   },
   {
     "ticker": "446720",
@@ -5639,18 +5659,18 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 46.1
+    "popularityScore": 46.0
   },
   {
-    "ticker": "CNI",
-    "name": "커네디언 내셔널 레일웨이",
+    "ticker": "NGG",
+    "name": "내셔널 그리드 ADR",
     "market": "US",
-    "price": 118.79,
-    "dpsTtm": 2.56,
-    "dividendYield": 2.17,
+    "price": 79.55,
+    "dpsTtm": 3.32,
+    "dividendYield": 4.18,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 71238363000.0,
-    "volume": 848333,
+    "marketCap": 79979294677.0,
+    "volume": 754297,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5659,7 +5679,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 46.1
+    "popularityScore": 45.7
   },
   {
     "ticker": "000815",
@@ -5679,7 +5699,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 45.7
+    "popularityScore": 45.6
   },
   {
     "ticker": "120110",
@@ -5699,47 +5719,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 45.7
-  },
-  {
-    "ticker": "TRP",
-    "name": "TC 에너지",
-    "market": "US",
-    "price": 66.57,
-    "dpsTtm": 2.5,
-    "dividendYield": 3.88,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 69365940000.0,
-    "volume": 1467169,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 45.5
-  },
-  {
-    "ticker": "LYG",
-    "name": "로이즈 뱅킹 그룹 ADR",
-    "market": "US",
-    "price": 4.62,
-    "dpsTtm": 0.22,
-    "dividendYield": 4.69,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 65594200301.0,
-    "volume": 24360217,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 44.8
+    "popularityScore": 45.6
   },
   {
     "ticker": "BCS",
@@ -5750,7 +5730,7 @@
     "dividendYield": 3.02,
     "dividendCycle": "QUARTERLY",
     "marketCap": 67842654183.0,
-    "volume": 4742293,
+    "volume": 4769132,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5759,18 +5739,18 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 44.7
+    "popularityScore": 44.6
   },
   {
-    "ticker": "AMX",
-    "name": "아메리카 모빌 ADR 시리즈 L",
+    "ticker": "LYG",
+    "name": "로이즈 뱅킹 그룹 ADR",
     "market": "US",
-    "price": 24.63,
-    "dpsTtm": 0.6,
-    "dividendYield": 2.46,
+    "price": 4.62,
+    "dpsTtm": 0.22,
+    "dividendYield": 4.69,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 73495365825.0,
-    "volume": 2585657,
+    "marketCap": 65594200301.0,
+    "volume": 24360289,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5779,7 +5759,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 44.0
+    "popularityScore": 44.2
   },
   {
     "ticker": "476550",
@@ -5799,7 +5779,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 43.7
+    "popularityScore": 43.6
   },
   {
     "ticker": "0094M0",
@@ -5819,7 +5799,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 43.5
+    "popularityScore": 43.4
+  },
+  {
+    "ticker": "AMX",
+    "name": "아메리카 모빌 ADR 시리즈 L",
+    "market": "US",
+    "price": 24.63,
+    "dpsTtm": 0.6,
+    "dividendYield": 2.46,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 73495365825.0,
+    "volume": 2585681,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 43.4
   },
   {
     "ticker": "SKYD",
@@ -5830,7 +5830,7 @@
     "dividendYield": 2.37,
     "dividendCycle": "QUARTERLY",
     "marketCap": 42119256773.0,
-    "volume": 71444119,
+    "volume": 71502493,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5839,27 +5839,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 43.3
-  },
-  {
-    "ticker": "RELX",
-    "name": "렐엑스 ADR",
-    "market": "US",
-    "price": 41.18,
-    "dpsTtm": 0.92,
-    "dividendYield": 2.23,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 71559974286.0,
-    "volume": 1591919,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 42.8
+    "popularityScore": 43.1
   },
   {
     "ticker": "FER",
@@ -5870,7 +5850,7 @@
     "dividendYield": 2.63,
     "dividendCycle": "QUARTERLY",
     "marketCap": 44196464436.0,
-    "volume": 7449080,
+    "volume": 7449181,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5879,7 +5859,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 42.8
+    "popularityScore": 42.7
   },
   {
     "ticker": "000080",
@@ -5899,18 +5879,18 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 42.7
+    "popularityScore": 42.6
   },
   {
-    "ticker": "INFY",
-    "name": "인포시스 ADR",
+    "ticker": "MFC",
+    "name": "매뉴라이프 파이낸셜",
     "market": "US",
-    "price": 12.01,
-    "dpsTtm": 0.54,
-    "dividendYield": 4.54,
+    "price": 39.83,
+    "dpsTtm": 1.35,
+    "dividendYield": 3.41,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 48648427020.0,
-    "volume": 15360510,
+    "marketCap": 65797558754.0,
+    "volume": 2248261,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5919,18 +5899,18 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 42.3
+    "popularityScore": 42.5
   },
   {
-    "ticker": "ARES",
-    "name": "아레스 매니지먼트",
+    "ticker": "RELX",
+    "name": "렐엑스 ADR",
     "market": "US",
-    "price": 128.29,
-    "dpsTtm": 5.4,
-    "dividendYield": 4.3,
+    "price": 41.18,
+    "dpsTtm": 0.92,
+    "dividendYield": 2.23,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 42376615915.0,
-    "volume": 3689427,
+    "marketCap": 71559974286.0,
+    "volume": 1592503,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -5959,7 +5939,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 42.1
+    "popularityScore": 42.0
   },
   {
     "ticker": "285130",
@@ -5979,7 +5959,47 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 42.1
+    "popularityScore": 42.0
+  },
+  {
+    "ticker": "INFY",
+    "name": "인포시스 ADR",
+    "market": "US",
+    "price": 12.01,
+    "dpsTtm": 0.54,
+    "dividendYield": 4.54,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 48648427020.0,
+    "volume": 15366435,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 42.0
+  },
+  {
+    "ticker": "ARES",
+    "name": "아레스 매니지먼트",
+    "market": "US",
+    "price": 128.29,
+    "dpsTtm": 5.4,
+    "dividendYield": 4.3,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 42376615915.0,
+    "volume": 3700509,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 42.0
   },
   {
     "ticker": "089860",
@@ -5999,7 +6019,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 42.0
+    "popularityScore": 41.9
   },
   {
     "ticker": "007310",
@@ -6019,7 +6039,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 42.0
+    "popularityScore": 41.9
   },
   {
     "ticker": "ED",
@@ -6030,7 +6050,7 @@
     "dividendYield": 3.12,
     "dividendCycle": "QUARTERLY",
     "marketCap": 42671314364.0,
-    "volume": 3751929,
+    "volume": 3752751,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -6039,7 +6059,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 41.9
+    "popularityScore": 41.8
   },
   {
     "ticker": "JEPI",
@@ -6050,7 +6070,7 @@
     "dividendYield": 8.27,
     "dividendCycle": "MONTHLY",
     "marketCap": 45813104000.0,
-    "volume": 4642816,
+    "volume": 4653443,
     "isHighRisk": false,
     "expenseRatio": 0.35,
     "topHoldings": [
@@ -6065,7 +6085,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 41.7
+    "popularityScore": 41.6
+  },
+  {
+    "ticker": "CVE",
+    "name": "세노버스 에너지",
+    "market": "US",
+    "price": 25.9,
+    "dpsTtm": 0.61,
+    "dividendYield": 2.41,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 47628365322.0,
+    "volume": 7013694,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 41.6
   },
   {
     "ticker": "157450",
@@ -6085,33 +6125,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 41.4
-  },
-  {
-    "ticker": "VNQ",
-    "name": "Vanguard Real Estate ETF",
-    "market": "US",
-    "price": 95.96,
-    "dpsTtm": 3.4,
-    "dividendYield": 3.55,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 38835469153.0,
-    "volume": 4486614,
-    "isHighRisk": false,
-    "expenseRatio": 0.12,
-    "topHoldings": [
-      "Prologis",
-      "American Tower",
-      "Equinix",
-      "Welltower",
-      "Public Storage"
-    ],
-    "topHoldingsAvailable": true,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 40.7
+    "popularityScore": 41.3
   },
   {
     "ticker": "MDY",
@@ -6122,11 +6136,37 @@
     "dividendYield": 1.09,
     "dividendCycle": "QUARTERLY",
     "marketCap": 25830352216.0,
-    "volume": 727473,
+    "volume": 783664,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
     "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 41.0
+  },
+  {
+    "ticker": "VNQ",
+    "name": "Vanguard Real Estate ETF",
+    "market": "US",
+    "price": 95.96,
+    "dpsTtm": 3.4,
+    "dividendYield": 3.55,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 38835469153.0,
+    "volume": 4491151,
+    "isHighRisk": false,
+    "expenseRatio": 0.12,
+    "topHoldings": [
+      "Prologis",
+      "American Tower",
+      "Equinix",
+      "Welltower",
+      "Public Storage"
+    ],
+    "topHoldingsAvailable": true,
     "isEtf": true,
     "assetType": "ETF",
     "isNewListing": false,
@@ -6143,26 +6183,6 @@
     "dividendCycle": "ANNUAL",
     "marketCap": 1154659781300.0,
     "volume": 77810,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 40.5
-  },
-  {
-    "ticker": "TAK",
-    "name": "다케다 파마슈티컬 ADR",
-    "market": "US",
-    "price": 20.92,
-    "dpsTtm": 0.63,
-    "dividendYield": 2.98,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 66844922754.0,
-    "volume": 2918532,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -6191,7 +6211,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 40.3
+    "popularityScore": 40.2
   },
   {
     "ticker": "JEPQ",
@@ -6202,7 +6222,7 @@
     "dividendYield": 12.9,
     "dividendCycle": "MONTHLY",
     "marketCap": 41620495000.0,
-    "volume": 5727359,
+    "volume": 5796434,
     "isHighRisk": false,
     "expenseRatio": 0.35,
     "topHoldings": [
@@ -6217,7 +6237,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 40.2
+    "popularityScore": 40.1
   },
   {
     "ticker": "0025N0",
@@ -6237,7 +6257,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 40.0
+    "popularityScore": 39.9
   },
   {
     "ticker": "402970",
@@ -6263,18 +6283,18 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 39.9
+    "popularityScore": 39.8
   },
   {
-    "ticker": "MFC",
-    "name": "매뉴라이프 파이낸셜",
+    "ticker": "TAK",
+    "name": "다케다 파마슈티컬 ADR",
     "market": "US",
-    "price": 39.83,
-    "dpsTtm": 1.35,
-    "dividendYield": 3.41,
+    "price": 20.92,
+    "dpsTtm": 0.63,
+    "dividendYield": 2.98,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 65797558754.0,
-    "volume": 1487902,
+    "marketCap": 66844922754.0,
+    "volume": 2986934,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -6286,15 +6306,15 @@
     "popularityScore": 39.8
   },
   {
-    "ticker": "CVE",
-    "name": "세노버스 에너지",
+    "ticker": "TRI",
+    "name": "톰슨 로이터",
     "market": "US",
-    "price": 25.9,
-    "dpsTtm": 0.61,
-    "dividendYield": 2.41,
+    "price": 100.23,
+    "dpsTtm": 2.62,
+    "dividendYield": 2.64,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 47628365322.0,
-    "volume": 5621980,
+    "marketCap": 43445582039.0,
+    "volume": 2055514,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -6303,7 +6323,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 39.6
+    "popularityScore": 39.3
   },
   {
     "ticker": "KRE",
@@ -6314,7 +6334,7 @@
     "dividendYield": 2.63,
     "dividendCycle": "QUARTERLY",
     "marketCap": 3995865176.0,
-    "volume": 20764887,
+    "volume": 21009888,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -6323,47 +6343,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 39.4
-  },
-  {
-    "ticker": "DB",
-    "name": "도이치은행",
-    "market": "US",
-    "price": 31.18,
-    "dpsTtm": 1.16,
-    "dividendYield": 3.72,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 57988480344.0,
-    "volume": 2475126,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 39.3
-  },
-  {
-    "ticker": "TRI",
-    "name": "톰슨 로이터",
-    "market": "US",
-    "price": 100.23,
-    "dpsTtm": 2.62,
-    "dividendYield": 2.64,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 43445582039.0,
-    "volume": 2010117,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 39.3
+    "popularityScore": 39.1
   },
   {
     "ticker": "481060",
@@ -6383,7 +6363,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 39.0
+    "popularityScore": 38.9
+  },
+  {
+    "ticker": "DB",
+    "name": "도이치은행",
+    "market": "US",
+    "price": 31.18,
+    "dpsTtm": 1.16,
+    "dividendYield": 3.72,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 57988480344.0,
+    "volume": 2475128,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 38.8
   },
   {
     "ticker": "476760",
@@ -6397,26 +6397,6 @@
     "volume": 2012138,
     "isHighRisk": false,
     "expenseRatio": 0.05,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 38.2
-  },
-  {
-    "ticker": "DGRO",
-    "name": "iShares Core Dividend Growth ETF",
-    "market": "US",
-    "price": 77.89,
-    "dpsTtm": 1.49,
-    "dividendYield": 2.05,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 45191778000.0,
-    "volume": 2099741,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
     "topHoldings": [],
     "topHoldingsAvailable": false,
     "isEtf": true,
@@ -6443,7 +6423,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 38.0
+    "popularityScore": 37.9
+  },
+  {
+    "ticker": "DGRO",
+    "name": "iShares Core Dividend Growth ETF",
+    "market": "US",
+    "price": 77.89,
+    "dpsTtm": 1.49,
+    "dividendYield": 2.05,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 45191778000.0,
+    "volume": 2106437,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 37.9
   },
   {
     "ticker": "E",
@@ -6454,7 +6454,7 @@
     "dividendYield": 4.86,
     "dividendCycle": "QUARTERLY",
     "marketCap": 72111373192.0,
-    "volume": 400050,
+    "volume": 400051,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -6463,27 +6463,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 37.9
-  },
-  {
-    "ticker": "DEO",
-    "name": "디아지오 ADR",
-    "market": "US",
-    "price": 98.12,
-    "dpsTtm": 2.0,
-    "dividendYield": 2.04,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 54643958766.0,
-    "volume": 803375,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 37.2
+    "popularityScore": 37.8
   },
   {
     "ticker": "NWG",
@@ -6494,7 +6474,7 @@
     "dividendYield": 6.45,
     "dividendCycle": "QUARTERLY",
     "marketCap": 57952339555.0,
-    "volume": 3783950,
+    "volume": 3785052,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -6503,7 +6483,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 36.9
+    "popularityScore": 36.7
+  },
+  {
+    "ticker": "DEO",
+    "name": "디아지오 ADR",
+    "market": "US",
+    "price": 98.12,
+    "dpsTtm": 2.0,
+    "dividendYield": 2.04,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 54643958766.0,
+    "volume": 803728,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 36.7
   },
   {
     "ticker": "003540",
@@ -6523,7 +6523,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 36.7
+    "popularityScore": 36.6
   },
   {
     "ticker": "457480",
@@ -6543,7 +6543,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 36.4
+    "popularityScore": 36.3
   },
   {
     "ticker": "415640",
@@ -6563,7 +6563,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 36.4
+    "popularityScore": 36.3
   },
   {
     "ticker": "482730",
@@ -6583,7 +6583,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 36.3
+    "popularityScore": 36.2
   },
   {
     "ticker": "004000",
@@ -6603,7 +6603,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 36.2
+    "popularityScore": 36.1
   },
   {
     "ticker": "XLRE",
@@ -6614,7 +6614,7 @@
     "dividendYield": 3.26,
     "dividendCycle": "QUARTERLY",
     "marketCap": 8419215000.0,
-    "volume": 11533906,
+    "volume": 11549047,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -6623,7 +6623,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 36.2
+    "popularityScore": 36.1
   },
   {
     "ticker": "494890",
@@ -6643,7 +6643,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 35.9
+    "popularityScore": 35.8
   },
   {
     "ticker": "IWN",
@@ -6654,7 +6654,7 @@
     "dividendYield": 1.73,
     "dividendCycle": "QUARTERLY",
     "marketCap": 13067150000.0,
-    "volume": 1343861,
+    "volume": 1344362,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -6663,7 +6663,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 35.5
+    "popularityScore": 35.4
   },
   {
     "ticker": "SCHH",
@@ -6674,7 +6674,7 @@
     "dividendYield": 2.95,
     "dividendCycle": "QUARTERLY",
     "marketCap": 12476884000.0,
-    "volume": 11464860,
+    "volume": 11464959,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -6683,7 +6683,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 35.1
+    "popularityScore": 35.0
   },
   {
     "ticker": "093050",
@@ -6703,7 +6703,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 35.0
+    "popularityScore": 34.9
   },
   {
     "ticker": "005300",
@@ -6723,7 +6723,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 34.8
+    "popularityScore": 34.7
   },
   {
     "ticker": "330590",
@@ -6743,7 +6743,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 33.9
+    "popularityScore": 33.8
   },
   {
     "ticker": "475720",
@@ -6763,7 +6763,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 33.8
+    "popularityScore": 33.7
   },
   {
     "ticker": "102970",
@@ -6783,7 +6783,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 33.7
+    "popularityScore": 33.6
   },
   {
     "ticker": "030190",
@@ -6803,7 +6803,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 33.5
+    "popularityScore": 33.4
   },
   {
     "ticker": "HDV",
@@ -6814,7 +6814,7 @@
     "dividendYield": 3.12,
     "dividendCycle": "QUARTERLY",
     "marketCap": 17273080000.0,
-    "volume": 5644365,
+    "volume": 5653264,
     "isHighRisk": false,
     "expenseRatio": 0.08,
     "topHoldings": [
@@ -6829,18 +6829,18 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 33.4
+    "popularityScore": 32.8
   },
   {
-    "ticker": "VHT",
-    "name": "Vanguard Health Care ETF",
+    "ticker": "SPHY",
+    "name": "State Street SPDR Portfolio High Yield Bd Indx ETF",
     "market": "US",
-    "price": 330.47,
-    "dpsTtm": 4.85,
-    "dividendYield": 1.47,
+    "price": 22.24,
+    "dpsTtm": 1.67,
+    "dividendYield": 7.52,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 20556727724.0,
-    "volume": 469916,
+    "marketCap": 11720480000.0,
+    "volume": 8922640,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -6849,7 +6849,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 32.9
+    "popularityScore": 32.5
   },
   {
     "ticker": "004490",
@@ -6869,7 +6869,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 32.5
+    "popularityScore": 32.4
+  },
+  {
+    "ticker": "VHT",
+    "name": "Vanguard Health Care ETF",
+    "market": "US",
+    "price": 330.47,
+    "dpsTtm": 4.85,
+    "dividendYield": 1.47,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 20556727724.0,
+    "volume": 470002,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 32.3
   },
   {
     "ticker": "007700",
@@ -6889,7 +6909,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 32.3
+    "popularityScore": 32.2
   },
   {
     "ticker": "069660",
@@ -6909,7 +6929,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 32.1
+    "popularityScore": 32.0
   },
   {
     "ticker": "448290",
@@ -6935,27 +6955,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 31.8
-  },
-  {
-    "ticker": "SPHY",
-    "name": "State Street SPDR Portfolio High Yield Bd Indx ETF",
-    "market": "US",
-    "price": 22.24,
-    "dpsTtm": 1.67,
-    "dividendYield": 7.52,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 11720480000.0,
-    "volume": 7922637,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 31.8
+    "popularityScore": 31.7
   },
   {
     "ticker": "356540",
@@ -6975,66 +6975,6 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 31.7
-  },
-  {
-    "ticker": "VYMI",
-    "name": "Vanguard Internatl High Div Yield ETF",
-    "market": "US",
-    "price": 94.57,
-    "dpsTtm": 3.74,
-    "dividendYield": 3.97,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 20772193636.0,
-    "volume": 1324261,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 31.7
-  },
-  {
-    "ticker": "IYR",
-    "name": "iShares US Real Estate ETF",
-    "market": "US",
-    "price": 100.78,
-    "dpsTtm": 2.39,
-    "dividendYield": 2.56,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 4303306000.0,
-    "volume": 4755403,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 31.7
-  },
-  {
-    "ticker": "DGRW",
-    "name": "WisdomTree US Quality Dividend Growth Fund",
-    "market": "US",
-    "price": 94.0,
-    "dpsTtm": 1.19,
-    "dividendYield": 1.28,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 18085600000.0,
-    "volume": 1371830,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
     "popularityScore": 31.6
   },
   {
@@ -7046,7 +6986,7 @@
     "dividendYield": 2.82,
     "dividendCycle": "QUARTERLY",
     "marketCap": 6867669967.0,
-    "volume": 3432904,
+    "volume": 3462784,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -7058,15 +6998,15 @@
     "popularityScore": 31.6
   },
   {
-    "ticker": "VBR",
-    "name": "Vanguard Morningstar Small-Cap Value ETF",
+    "ticker": "IYR",
+    "name": "iShares US Real Estate ETF",
     "market": "US",
-    "price": 233.89,
-    "dpsTtm": 4.42,
-    "dividendYield": 1.91,
+    "price": 100.78,
+    "dpsTtm": 2.39,
+    "dividendYield": 2.56,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 36931120370.0,
-    "volume": 416142,
+    "marketCap": 4303306000.0,
+    "volume": 4764242,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -7076,6 +7016,26 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 31.5
+  },
+  {
+    "ticker": "VYMI",
+    "name": "Vanguard Internatl High Div Yield ETF",
+    "market": "US",
+    "price": 94.57,
+    "dpsTtm": 3.74,
+    "dividendYield": 3.97,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 20772193636.0,
+    "volume": 1325208,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 31.4
   },
   {
     "ticker": "214320",
@@ -7095,7 +7055,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 31.4
+    "popularityScore": 31.3
   },
   {
     "ticker": "441800",
@@ -7115,7 +7075,47 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 31.3
+    "popularityScore": 31.1
+  },
+  {
+    "ticker": "VBR",
+    "name": "Vanguard Morningstar Small-Cap Value ETF",
+    "market": "US",
+    "price": 233.89,
+    "dpsTtm": 4.42,
+    "dividendYield": 1.91,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 36931120370.0,
+    "volume": 416287,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 31.1
+  },
+  {
+    "ticker": "DGRW",
+    "name": "WisdomTree US Quality Dividend Growth Fund",
+    "market": "US",
+    "price": 94.0,
+    "dpsTtm": 1.19,
+    "dividendYield": 1.28,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 18085600000.0,
+    "volume": 1371866,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 31.1
   },
   {
     "ticker": "489250",
@@ -7135,7 +7135,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 31.1
+    "popularityScore": 31.0
   },
   {
     "ticker": "494670",
@@ -7155,7 +7155,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 30.9
+    "popularityScore": 30.8
   },
   {
     "ticker": "003470",
@@ -7175,7 +7175,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 30.8
+    "popularityScore": 30.7
   },
   {
     "ticker": "138540",
@@ -7189,26 +7189,6 @@
     "volume": 131347,
     "isHighRisk": false,
     "expenseRatio": 0.15,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 30.4
-  },
-  {
-    "ticker": "PFF",
-    "name": "iShares Preferred and Income Securities ETF",
-    "market": "US",
-    "price": 27.37,
-    "dpsTtm": 1.75,
-    "dividendYield": 6.44,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 10648298500.0,
-    "volume": 5814470,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
     "topHoldings": [],
     "topHoldingsAvailable": false,
     "isEtf": true,
@@ -7235,7 +7215,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 30.2
+    "popularityScore": 30.1
   },
   {
     "ticker": "005180",
@@ -7255,7 +7235,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 30.2
+    "popularityScore": 30.1
+  },
+  {
+    "ticker": "PFF",
+    "name": "iShares Preferred and Income Securities ETF",
+    "market": "US",
+    "price": 27.37,
+    "dpsTtm": 1.75,
+    "dividendYield": 6.44,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 10648298500.0,
+    "volume": 5814973,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 30.0
   },
   {
     "ticker": "XOP",
@@ -7266,7 +7266,7 @@
     "dividendYield": 1.99,
     "dividendCycle": "QUARTERLY",
     "marketCap": 3312000000.0,
-    "volume": 3081362,
+    "volume": 3173363,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -7275,7 +7275,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 30.2
+    "popularityScore": 29.9
   },
   {
     "ticker": "071055",
@@ -7295,7 +7295,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 30.0
+    "popularityScore": 29.8
   },
   {
     "ticker": "484790",
@@ -7315,7 +7315,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 29.8
+    "popularityScore": 29.7
   },
   {
     "ticker": "137310",
@@ -7335,7 +7335,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 29.5
+    "popularityScore": 29.4
   },
   {
     "ticker": "496020",
@@ -7355,7 +7355,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 29.2
+    "popularityScore": 29.1
   },
   {
     "ticker": "DVY",
@@ -7366,7 +7366,7 @@
     "dividendYield": 3.74,
     "dividendCycle": "QUARTERLY",
     "marketCap": 21959052000.0,
-    "volume": 543373,
+    "volume": 543426,
     "isHighRisk": false,
     "expenseRatio": 0.38,
     "topHoldings": [
@@ -7381,7 +7381,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 28.9
+    "popularityScore": 28.6
   },
   {
     "ticker": "0139F0",
@@ -7401,7 +7401,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 28.4
+    "popularityScore": 28.3
   },
   {
     "ticker": "BKLN",
@@ -7412,7 +7412,7 @@
     "dividendYield": 6.36,
     "dividendCycle": "QUARTERLY",
     "marketCap": 5709512000.0,
-    "volume": 9670215,
+    "volume": 9670517,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -7421,7 +7421,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 28.4
+    "popularityScore": 28.3
   },
   {
     "ticker": "003570",
@@ -7441,7 +7441,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 28.3
+    "popularityScore": 28.2
   },
   {
     "ticker": "100840",
@@ -7461,7 +7461,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 28.1
+    "popularityScore": 28.0
   },
   {
     "ticker": "458760",
@@ -7481,27 +7481,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 27.9
-  },
-  {
-    "ticker": "0007F0",
-    "name": "KODEX 27-12 회사채(AA-이상)액티브",
-    "market": "KR",
-    "price": 9995.0,
-    "dpsTtm": 322.84,
-    "dividendYield": 3.23,
-    "dividendCycle": "ANNUAL",
-    "marketCap": 862100000000.0,
-    "volume": 38833,
-    "isHighRisk": false,
-    "expenseRatio": 0.09,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 27.9
+    "popularityScore": 27.8
   },
   {
     "ticker": "451540",
@@ -7521,7 +7501,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 27.8
+    "popularityScore": 27.7
+  },
+  {
+    "ticker": "0007F0",
+    "name": "KODEX 27-12 회사채(AA-이상)액티브",
+    "market": "KR",
+    "price": 9995.0,
+    "dpsTtm": 322.84,
+    "dividendYield": 3.23,
+    "dividendCycle": "ANNUAL",
+    "marketCap": 862100000000.0,
+    "volume": 38833,
+    "isHighRisk": false,
+    "expenseRatio": 0.09,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 27.7
   },
   {
     "ticker": "435420",
@@ -7541,27 +7541,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 27.7
-  },
-  {
-    "ticker": "AMLP",
-    "name": "Alerian MLP ETF",
-    "market": "US",
-    "price": 49.88,
-    "dpsTtm": 3.77,
-    "dividendYield": 7.61,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 12001498110.0,
-    "volume": 1985136,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 27.7
+    "popularityScore": 27.6
   },
   {
     "ticker": "453340",
@@ -7581,7 +7561,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 27.6
+    "popularityScore": 27.5
+  },
+  {
+    "ticker": "VOE",
+    "name": "Vanguard Morningstar Mid-Cap Value ETF",
+    "market": "US",
+    "price": 202.01,
+    "dpsTtm": 3.88,
+    "dividendYield": 1.94,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 24133631089.0,
+    "volume": 337424,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 27.3
   },
   {
     "ticker": "IWS",
@@ -7592,7 +7592,7 @@
     "dividendYield": 1.56,
     "dividendCycle": "QUARTERLY",
     "marketCap": 14732328000.0,
-    "volume": 549286,
+    "volume": 549287,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -7601,18 +7601,18 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 27.6
+    "popularityScore": 27.3
   },
   {
-    "ticker": "VFH",
-    "name": "Vanguard Financials ETF",
+    "ticker": "AMLP",
+    "name": "Alerian MLP ETF",
     "market": "US",
-    "price": 131.24,
-    "dpsTtm": 2.24,
-    "dividendYield": 1.73,
+    "price": 49.88,
+    "dpsTtm": 3.77,
+    "dividendYield": 7.61,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 12681398743.0,
-    "volume": 722290,
+    "marketCap": 12001498110.0,
+    "volume": 2032397,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -7621,7 +7621,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 27.4
+    "popularityScore": 27.3
   },
   {
     "ticker": "VDC",
@@ -7632,47 +7632,7 @@
     "dividendYield": 2.49,
     "dividendCycle": "QUARTERLY",
     "marketCap": 8148691748.0,
-    "volume": 521448,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 27.4
-  },
-  {
-    "ticker": "GPIX",
-    "name": "Goldman Sachs S&P 500 Premium Income ETF",
-    "market": "US",
-    "price": 52.77,
-    "dpsTtm": 4.6,
-    "dividendYield": 8.83,
-    "dividendCycle": "MONTHLY",
-    "marketCap": 6801525300.0,
-    "volume": 3132867,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 27.4
-  },
-  {
-    "ticker": "AOR",
-    "name": "iShares Core 60/40 Balanced Allocation ETF",
-    "market": "US",
-    "price": 66.61,
-    "dpsTtm": 1.82,
-    "dividendYield": 2.74,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 4959114500.0,
-    "volume": 2721996,
+    "volume": 521782,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -7682,6 +7642,26 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 27.3
+  },
+  {
+    "ticker": "VFH",
+    "name": "Vanguard Financials ETF",
+    "market": "US",
+    "price": 131.24,
+    "dpsTtm": 2.24,
+    "dividendYield": 1.73,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 12681398743.0,
+    "volume": 722501,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 27.2
   },
   {
     "ticker": "030610",
@@ -7701,7 +7681,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 27.1
+    "popularityScore": 27.0
   },
   {
     "ticker": "192400",
@@ -7721,7 +7701,47 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 26.9
+    "popularityScore": 26.8
+  },
+  {
+    "ticker": "GPIX",
+    "name": "Goldman Sachs S&P 500 Premium Income ETF",
+    "market": "US",
+    "price": 52.77,
+    "dpsTtm": 4.6,
+    "dividendYield": 8.83,
+    "dividendCycle": "MONTHLY",
+    "marketCap": 6801525300.0,
+    "volume": 3141921,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 26.8
+  },
+  {
+    "ticker": "AOR",
+    "name": "iShares Core 60/40 Balanced Allocation ETF",
+    "market": "US",
+    "price": 66.61,
+    "dpsTtm": 1.82,
+    "dividendYield": 2.74,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 4959114500.0,
+    "volume": 2722010,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 26.8
   },
   {
     "ticker": "451800",
@@ -7741,7 +7761,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 26.8
+    "popularityScore": 26.7
   },
   {
     "ticker": "365550",
@@ -7761,7 +7781,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 26.8
+    "popularityScore": 26.7
   },
   {
     "ticker": "025540",
@@ -7781,7 +7801,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 26.8
+    "popularityScore": 26.7
   },
   {
     "ticker": "001060",
@@ -7801,7 +7821,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 26.7
+    "popularityScore": 26.6
   },
   {
     "ticker": "491620",
@@ -7821,27 +7841,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 26.6
-  },
-  {
-    "ticker": "VOE",
-    "name": "Vanguard Morningstar Mid-Cap Value ETF",
-    "market": "US",
-    "price": 202.01,
-    "dpsTtm": 3.88,
-    "dividendYield": 1.94,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 24133631089.0,
-    "volume": 287199,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 26.6
+    "popularityScore": 26.4
   },
   {
     "ticker": "071320",
@@ -7861,7 +7861,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 26.0
+    "popularityScore": 25.9
   },
   {
     "ticker": "495050",
@@ -7881,52 +7881,6 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 25.8
-  },
-  {
-    "ticker": "VDE",
-    "name": "Vanguard Energy ETF",
-    "market": "US",
-    "price": 165.38,
-    "dpsTtm": 4.13,
-    "dividendYield": 2.56,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 9832985926.0,
-    "volume": 559117,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 25.8
-  },
-  {
-    "ticker": "NOBL",
-    "name": "ProShares S&P 500 Dividend Aristocrats ETF",
-    "market": "US",
-    "price": 58.29,
-    "dpsTtm": 1.17,
-    "dividendYield": 2.03,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 12013569117.0,
-    "volume": 1359719,
-    "isHighRisk": false,
-    "expenseRatio": 0.35,
-    "topHoldings": [
-      "Caterpillar",
-      "Chubb",
-      "Exxon Mobil",
-      "Chevron",
-      "AbbVie"
-    ],
-    "topHoldingsAvailable": true,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
     "popularityScore": 25.7
   },
   {
@@ -7938,7 +7892,7 @@
     "dividendYield": 3.96,
     "dividendCycle": "QUARTERLY",
     "marketCap": 43433093052.0,
-    "volume": 961781,
+    "volume": 961825,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -7947,7 +7901,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 25.7
+    "popularityScore": 25.6
+  },
+  {
+    "ticker": "VDE",
+    "name": "Vanguard Energy ETF",
+    "market": "US",
+    "price": 165.38,
+    "dpsTtm": 4.13,
+    "dividendYield": 2.56,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 9832985926.0,
+    "volume": 559210,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 25.5
   },
   {
     "ticker": "SDY",
@@ -7958,7 +7932,7 @@
     "dividendYield": 2.42,
     "dividendCycle": "QUARTERLY",
     "marketCap": 21861954976.0,
-    "volume": 351484,
+    "volume": 351490,
     "isHighRisk": false,
     "expenseRatio": 0.35,
     "topHoldings": [
@@ -7973,7 +7947,33 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 25.6
+    "popularityScore": 25.3
+  },
+  {
+    "ticker": "NOBL",
+    "name": "ProShares S&P 500 Dividend Aristocrats ETF",
+    "market": "US",
+    "price": 58.29,
+    "dpsTtm": 1.17,
+    "dividendYield": 2.03,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 12013569117.0,
+    "volume": 1360783,
+    "isHighRisk": false,
+    "expenseRatio": 0.35,
+    "topHoldings": [
+      "Caterpillar",
+      "Chubb",
+      "Exxon Mobil",
+      "Chevron",
+      "AbbVie"
+    ],
+    "topHoldingsAvailable": true,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 25.2
   },
   {
     "ticker": "QYLD",
@@ -7984,7 +7984,7 @@
     "dividendYield": 12.6,
     "dividendCycle": "MONTHLY",
     "marketCap": 7687222400.0,
-    "volume": 6424752,
+    "volume": 6450816,
     "isHighRisk": false,
     "expenseRatio": 0.6,
     "topHoldings": [
@@ -7997,7 +7997,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 25.3
+    "popularityScore": 24.7
   },
   {
     "ticker": "293940",
@@ -8017,7 +8017,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 24.5
+    "popularityScore": 24.3
   },
   {
     "ticker": "079900",
@@ -8037,7 +8037,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 24.4
+    "popularityScore": 24.2
   },
   {
     "ticker": "GPIQ",
@@ -8048,7 +8048,7 @@
     "dividendYield": 11.1,
     "dividendCycle": "MONTHLY",
     "marketCap": 6920025000.0,
-    "volume": 1969718,
+    "volume": 1983620,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8057,7 +8057,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 24.4
+    "popularityScore": 23.8
   },
   {
     "ticker": "004690",
@@ -8077,7 +8077,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 23.6
+    "popularityScore": 23.4
   },
   {
     "ticker": "385560",
@@ -8097,7 +8097,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 23.4
+    "popularityScore": 23.3
   },
   {
     "ticker": "COWZ",
@@ -8108,7 +8108,7 @@
     "dividendYield": 2.06,
     "dividendCycle": "QUARTERLY",
     "marketCap": 18549359000.0,
-    "volume": 652392,
+    "volume": 652797,
     "isHighRisk": false,
     "expenseRatio": 0.49,
     "topHoldings": [
@@ -8123,7 +8123,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 23.1
+    "popularityScore": 23.0
   },
   {
     "ticker": "251600",
@@ -8143,7 +8143,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 22.8
+    "popularityScore": 22.7
   },
   {
     "ticker": "0105E0",
@@ -8163,33 +8163,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 22.8
-  },
-  {
-    "ticker": "SPYD",
-    "name": "State Street SPDR Portfolio S&P 500 High Dvd ETF",
-    "market": "US",
-    "price": 47.4,
-    "dpsTtm": 2.06,
-    "dividendYield": 4.38,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 7432320000.0,
-    "volume": 1815140,
-    "isHighRisk": false,
-    "expenseRatio": 0.07,
-    "topHoldings": [
-      "Iron Mountain",
-      "Seagate Technology",
-      "Baker Hughes",
-      "Valero Energy",
-      "AbbVie"
-    ],
-    "topHoldingsAvailable": true,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 22.8
+    "popularityScore": 22.7
   },
   {
     "ticker": "001680",
@@ -8209,7 +8183,33 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 22.7
+    "popularityScore": 22.5
+  },
+  {
+    "ticker": "SPYD",
+    "name": "State Street SPDR Portfolio S&P 500 High Dvd ETF",
+    "market": "US",
+    "price": 47.4,
+    "dpsTtm": 2.06,
+    "dividendYield": 4.38,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 7432320000.0,
+    "volume": 1817251,
+    "isHighRisk": false,
+    "expenseRatio": 0.07,
+    "topHoldings": [
+      "Iron Mountain",
+      "Seagate Technology",
+      "Baker Hughes",
+      "Valero Energy",
+      "AbbVie"
+    ],
+    "topHoldingsAvailable": true,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 22.4
   },
   {
     "ticker": "VPU",
@@ -8220,7 +8220,7 @@
     "dividendYield": 2.83,
     "dividendCycle": "QUARTERLY",
     "marketCap": 8089177387.0,
-    "volume": 399955,
+    "volume": 401895,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8229,7 +8229,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 22.7
+    "popularityScore": 22.2
   },
   {
     "ticker": "471230",
@@ -8249,7 +8249,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 21.5
+    "popularityScore": 21.4
   },
   {
     "ticker": "MAIN",
@@ -8260,7 +8260,7 @@
     "dividendYield": 5.73,
     "dividendCycle": "MONTHLY",
     "marketCap": 5391487342.0,
-    "volume": 1465906,
+    "volume": 1468200,
     "isHighRisk": false,
     "expenseRatio": 0.0,
     "topHoldings": [],
@@ -8269,7 +8269,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 21.2
+    "popularityScore": 20.8
   },
   {
     "ticker": "VIS",
@@ -8280,7 +8280,7 @@
     "dividendYield": 1.05,
     "dividendCycle": "QUARTERLY",
     "marketCap": 7778547156.0,
-    "volume": 185141,
+    "volume": 185224,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8289,27 +8289,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 20.7
-  },
-  {
-    "ticker": "PGX",
-    "name": "Invesco Preferred ETF",
-    "market": "US",
-    "price": 9.67,
-    "dpsTtm": 0.68,
-    "dividendYield": 7.1,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 3758245500.0,
-    "volume": 9984946,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 20.5
+    "popularityScore": 20.3
   },
   {
     "ticker": "IDV",
@@ -8320,7 +8300,7 @@
     "dividendYield": 5.97,
     "dividendCycle": "QUARTERLY",
     "marketCap": 7799184000.0,
-    "volume": 1383573,
+    "volume": 1383998,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8329,7 +8309,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 20.3
+    "popularityScore": 20.0
+  },
+  {
+    "ticker": "PGX",
+    "name": "Invesco Preferred ETF",
+    "market": "US",
+    "price": 9.67,
+    "dpsTtm": 0.68,
+    "dividendYield": 7.1,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 3758245500.0,
+    "volume": 9984974,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 20.0
   },
   {
     "ticker": "268280",
@@ -8349,7 +8349,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 20.0
+    "popularityScore": 19.9
   },
   {
     "ticker": "KBE",
@@ -8360,7 +8360,7 @@
     "dividendYield": 2.58,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1152530832.0,
-    "volume": 3829745,
+    "volume": 3838040,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8369,7 +8369,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 19.9
+    "popularityScore": 19.8
   },
   {
     "ticker": "434060",
@@ -8389,47 +8389,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 19.7
-  },
-  {
-    "ticker": "FHLC",
-    "name": "Fidelity MSCI Health Care Index ETF",
-    "market": "US",
-    "price": 85.53,
-    "dpsTtm": 1.14,
-    "dividendYield": 1.34,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 3951486000.0,
-    "volume": 934748,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
     "popularityScore": 19.5
-  },
-  {
-    "ticker": "014820",
-    "name": "동원시스템즈",
-    "market": "KR",
-    "price": 21350.0,
-    "dpsTtm": 600.0,
-    "dividendYield": 2.72,
-    "dividendCycle": "ANNUAL",
-    "marketCap": 618963870700.0,
-    "volume": 15091,
-    "isHighRisk": false,
-    "expenseRatio": 0.0,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": false,
-    "assetType": "STOCK",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 19.3
   },
   {
     "ticker": "317450",
@@ -8449,7 +8409,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 19.2
+    "popularityScore": 19.1
+  },
+  {
+    "ticker": "014820",
+    "name": "동원시스템즈",
+    "market": "KR",
+    "price": 21350.0,
+    "dpsTtm": 600.0,
+    "dividendYield": 2.72,
+    "dividendCycle": "ANNUAL",
+    "marketCap": 618963870700.0,
+    "volume": 15091,
+    "isHighRisk": false,
+    "expenseRatio": 0.0,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": false,
+    "assetType": "STOCK",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 19.1
   },
   {
     "ticker": "064960",
@@ -8469,18 +8449,18 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 19.2
+    "popularityScore": 19.1
   },
   {
-    "ticker": "XHB",
-    "name": "State Street SPDR S&P Homebuilders ETF",
+    "ticker": "FHLC",
+    "name": "Fidelity MSCI Health Care Index ETF",
     "market": "US",
-    "price": 95.93,
-    "dpsTtm": 1.09,
-    "dividendYield": 1.14,
+    "price": 85.53,
+    "dpsTtm": 1.14,
+    "dividendYield": 1.34,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 1549271035.0,
-    "volume": 1644893,
+    "marketCap": 3951486000.0,
+    "volume": 934907,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8489,7 +8469,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 19.2
+    "popularityScore": 19.1
+  },
+  {
+    "ticker": "FDL",
+    "name": "First Tr Morningstar Dividend Leaders Index Fund",
+    "market": "US",
+    "price": 50.62,
+    "dpsTtm": 2.0,
+    "dividendYield": 4.0,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 8187785101.0,
+    "volume": 827694,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 18.8
   },
   {
     "ticker": "447770",
@@ -8509,18 +8509,18 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 18.9
+    "popularityScore": 18.7
   },
   {
-    "ticker": "FDL",
-    "name": "First Tr Morningstar Dividend Leaders Index Fund",
+    "ticker": "XHB",
+    "name": "State Street SPDR S&P Homebuilders ETF",
     "market": "US",
-    "price": 50.62,
-    "dpsTtm": 2.0,
-    "dividendYield": 4.0,
+    "price": 95.93,
+    "dpsTtm": 1.09,
+    "dividendYield": 1.14,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 8187785101.0,
-    "volume": 827691,
+    "marketCap": 1549271035.0,
+    "volume": 1645494,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8529,7 +8529,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 18.9
+    "popularityScore": 18.6
   },
   {
     "ticker": "383800",
@@ -8549,7 +8549,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 18.6
+    "popularityScore": 18.5
   },
   {
     "ticker": "VIGI",
@@ -8560,7 +8560,7 @@
     "dividendYield": 2.03,
     "dividendCycle": "QUARTERLY",
     "marketCap": 8813953764.0,
-    "volume": 228696,
+    "volume": 228843,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8569,7 +8569,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 18.5
+    "popularityScore": 18.3
   },
   {
     "ticker": "365780",
@@ -8589,7 +8589,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 18.3
+    "popularityScore": 18.2
   },
   {
     "ticker": "371460",
@@ -8609,27 +8609,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 17.6
-  },
-  {
-    "ticker": "FVD",
-    "name": "First Trust Value Line Dividend Index Fund",
-    "market": "US",
-    "price": 49.23,
-    "dpsTtm": 1.13,
-    "dividendYield": 2.32,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 7765583719.0,
-    "volume": 844657,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 17.6
+    "popularityScore": 17.4
   },
   {
     "ticker": "094800",
@@ -8649,7 +8629,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 17.5
+    "popularityScore": 17.4
+  },
+  {
+    "ticker": "FVD",
+    "name": "First Trust Value Line Dividend Index Fund",
+    "market": "US",
+    "price": 49.23,
+    "dpsTtm": 1.13,
+    "dividendYield": 2.32,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 7765583719.0,
+    "volume": 844659,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 17.4
   },
   {
     "ticker": "002960",
@@ -8669,7 +8669,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 17.1
+    "popularityScore": 17.0
   },
   {
     "ticker": "036530",
@@ -8689,7 +8689,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 17.0
+    "popularityScore": 16.9
   },
   {
     "ticker": "DIVO",
@@ -8700,7 +8700,7 @@
     "dividendYield": 6.79,
     "dividendCycle": "QUARTERLY",
     "marketCap": 7567346000.0,
-    "volume": 915656,
+    "volume": 916315,
     "isHighRisk": false,
     "expenseRatio": 0.55,
     "topHoldings": [
@@ -8715,7 +8715,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 16.9
+    "popularityScore": 16.8
   },
   {
     "ticker": "PDI",
@@ -8726,7 +8726,7 @@
     "dividendYield": 20.06,
     "dividendCycle": "MONTHLY",
     "marketCap": 6400959488.0,
-    "volume": 3386125,
+    "volume": 3401836,
     "isHighRisk": true,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8735,27 +8735,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 16.7
-  },
-  {
-    "ticker": "AOM",
-    "name": "iShares Core 40/60 Moderate Allocation ETF",
-    "market": "US",
-    "price": 48.05,
-    "dpsTtm": 1.55,
-    "dividendYield": 3.24,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 2332827500.0,
-    "volume": 1419654,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 15.7
+    "popularityScore": 16.5
   },
   {
     "ticker": "114260",
@@ -8775,7 +8755,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 15.5
+    "popularityScore": 15.3
+  },
+  {
+    "ticker": "AOM",
+    "name": "iShares Core 40/60 Moderate Allocation ETF",
+    "market": "US",
+    "price": 48.05,
+    "dpsTtm": 1.55,
+    "dividendYield": 3.24,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 2332827500.0,
+    "volume": 1419656,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 15.1
   },
   {
     "ticker": "OIH",
@@ -8786,7 +8786,7 @@
     "dividendYield": 1.44,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1514641545.0,
-    "volume": 273233,
+    "volume": 278733,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8795,7 +8795,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 15.0
+    "popularityScore": 14.8
   },
   {
     "ticker": "438330",
@@ -8815,27 +8815,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 14.3
-  },
-  {
-    "ticker": "371160",
-    "name": "TIGER 차이나항셍테크",
-    "market": "KR",
-    "price": 5165.0,
-    "dpsTtm": 65.08,
-    "dividendYield": 1.26,
-    "dividendCycle": "ANNUAL",
-    "marketCap": 361800000000.0,
-    "volume": 316600,
-    "isHighRisk": false,
-    "expenseRatio": 0.09,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 14.3
+    "popularityScore": 14.2
   },
   {
     "ticker": "017940",
@@ -8855,7 +8835,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 14.3
+    "popularityScore": 14.2
+  },
+  {
+    "ticker": "371160",
+    "name": "TIGER 차이나항셍테크",
+    "market": "KR",
+    "price": 5165.0,
+    "dpsTtm": 65.08,
+    "dividendYield": 1.26,
+    "dividendCycle": "ANNUAL",
+    "marketCap": 361800000000.0,
+    "volume": 316600,
+    "isHighRisk": false,
+    "expenseRatio": 0.09,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 14.1
   },
   {
     "ticker": "DEM",
@@ -8866,7 +8866,7 @@
     "dividendYield": 4.22,
     "dividendCycle": "QUARTERLY",
     "marketCap": 3846000000.0,
-    "volume": 508288,
+    "volume": 508289,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8875,7 +8875,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 13.4
+    "popularityScore": 13.3
   },
   {
     "ticker": "XYLD",
@@ -8886,7 +8886,7 @@
     "dividendYield": 10.73,
     "dividendCycle": "MONTHLY",
     "marketCap": 3304661800.0,
-    "volume": 1098620,
+    "volume": 1101154,
     "isHighRisk": false,
     "expenseRatio": 0.6,
     "topHoldings": [
@@ -8899,7 +8899,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 13.4
+    "popularityScore": 13.3
   },
   {
     "ticker": "495850",
@@ -8919,7 +8919,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 13.1
+    "popularityScore": 13.0
   },
   {
     "ticker": "451000",
@@ -8939,7 +8939,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 12.8
+    "popularityScore": 12.7
   },
   {
     "ticker": "490490",
@@ -8959,7 +8959,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 12.7
+    "popularityScore": 12.6
   },
   {
     "ticker": "00104K",
@@ -8979,7 +8979,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 12.6
+    "popularityScore": 12.5
   },
   {
     "ticker": "CALF",
@@ -8990,7 +8990,7 @@
     "dividendYield": 1.18,
     "dividendCycle": "QUARTERLY",
     "marketCap": 3717844000.0,
-    "volume": 389547,
+    "volume": 389552,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -8999,7 +8999,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 12.5
+    "popularityScore": 12.3
   },
   {
     "ticker": "148070",
@@ -9019,7 +9019,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 12.4
+    "popularityScore": 12.2
   },
   {
     "ticker": "277630",
@@ -9039,7 +9039,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 12.0
+    "popularityScore": 11.8
   },
   {
     "ticker": "FENY",
@@ -9050,7 +9050,7 @@
     "dividendYield": 2.5,
     "dividendCycle": "QUARTERLY",
     "marketCap": 2027098000.0,
-    "volume": 1529874,
+    "volume": 1529905,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9059,27 +9059,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 11.9
-  },
-  {
-    "ticker": "0119H0",
-    "name": "KODEX 28-12 회사채(AA-이상)액티브",
-    "market": "KR",
-    "price": 9775.0,
-    "dpsTtm": 328.44,
-    "dividendYield": 3.36,
-    "dividendCycle": "ANNUAL",
-    "marketCap": 520100000000.0,
-    "volume": 28482,
-    "isHighRisk": false,
-    "expenseRatio": 0.09,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 11.3
+    "popularityScore": 11.8
   },
   {
     "ticker": "290130",
@@ -9099,27 +9079,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 11.3
-  },
-  {
-    "ticker": "DON",
-    "name": "WisdomTree US MidCap Dividend Fund",
-    "market": "US",
-    "price": 54.48,
-    "dpsTtm": 1.33,
-    "dividendYield": 2.47,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 4135032000.0,
-    "volume": 135800,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 11.3
+    "popularityScore": 11.2
   },
   {
     "ticker": "VAW",
@@ -9130,7 +9090,7 @@
     "dividendYield": 1.69,
     "dividendCycle": "QUARTERLY",
     "marketCap": 2727477838.0,
-    "volume": 99980,
+    "volume": 99983,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9139,18 +9099,38 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 11.3
+    "popularityScore": 11.2
   },
   {
-    "ticker": "FIDU",
-    "name": "Fidelity MSCI Industrials Index ETF",
+    "ticker": "0119H0",
+    "name": "KODEX 28-12 회사채(AA-이상)액티브",
+    "market": "KR",
+    "price": 9775.0,
+    "dpsTtm": 328.44,
+    "dividendYield": 3.36,
+    "dividendCycle": "ANNUAL",
+    "marketCap": 520100000000.0,
+    "volume": 28482,
+    "isHighRisk": false,
+    "expenseRatio": 0.09,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 11.1
+  },
+  {
+    "ticker": "DON",
+    "name": "WisdomTree US MidCap Dividend Fund",
     "market": "US",
-    "price": 88.04,
-    "dpsTtm": 0.89,
-    "dividendYield": 1.03,
+    "price": 54.48,
+    "dpsTtm": 1.33,
+    "dividendYield": 2.47,
     "dividendCycle": "QUARTERLY",
-    "marketCap": 2407894000.0,
-    "volume": 258813,
+    "marketCap": 4135032000.0,
+    "volume": 135801,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9179,7 +9159,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 11.0
+    "popularityScore": 10.9
+  },
+  {
+    "ticker": "FIDU",
+    "name": "Fidelity MSCI Industrials Index ETF",
+    "market": "US",
+    "price": 88.04,
+    "dpsTtm": 0.89,
+    "dividendYield": 1.03,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 2407894000.0,
+    "volume": 258825,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 10.9
   },
   {
     "ticker": "IYT",
@@ -9190,7 +9190,7 @@
     "dividendYield": 1.03,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1904634000.0,
-    "volume": 612706,
+    "volume": 619655,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9199,7 +9199,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 11.0
+    "popularityScore": 10.9
   },
   {
     "ticker": "VNQI",
@@ -9210,7 +9210,7 @@
     "dividendYield": 3.83,
     "dividendCycle": "QUARTERLY",
     "marketCap": 3127535425.0,
-    "volume": 348298,
+    "volume": 348322,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9219,7 +9219,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 10.9
+    "popularityScore": 10.8
   },
   {
     "ticker": "003300",
@@ -9239,7 +9239,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 10.6
+    "popularityScore": 10.5
   },
   {
     "ticker": "SCHY",
@@ -9250,7 +9250,7 @@
     "dividendYield": 3.81,
     "dividendCycle": "QUARTERLY",
     "marketCap": 2710428000.0,
-    "volume": 546148,
+    "volume": 547231,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9259,7 +9259,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 10.6
+    "popularityScore": 10.5
   },
   {
     "ticker": "496080",
@@ -9279,7 +9279,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 10.4
+    "popularityScore": 10.3
   },
   {
     "ticker": "284740",
@@ -9299,7 +9299,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 10.4
+    "popularityScore": 10.2
   },
   {
     "ticker": "002350",
@@ -9319,7 +9319,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 10.1
+    "popularityScore": 10.0
   },
   {
     "ticker": "251350",
@@ -9339,7 +9339,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 9.4
+    "popularityScore": 9.2
   },
   {
     "ticker": "453810",
@@ -9359,7 +9359,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 9.4
+    "popularityScore": 9.2
   },
   {
     "ticker": "BIZD",
@@ -9370,7 +9370,7 @@
     "dividendYield": 13.27,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1430055000.0,
-    "volume": 4381852,
+    "volume": 4381904,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9379,7 +9379,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 9.3
+    "popularityScore": 9.2
   },
   {
     "ticker": "0061Z0",
@@ -9399,27 +9399,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 9.1
-  },
-  {
-    "ticker": "MLPA",
-    "name": "Global X Mlp Etf",
-    "market": "US",
-    "price": 51.36,
-    "dpsTtm": 3.87,
-    "dividendYield": 7.56,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 2215600396.0,
-    "volume": 224237,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 9.1
+    "popularityScore": 9.0
   },
   {
     "ticker": "FUTY",
@@ -9430,7 +9410,7 @@
     "dividendYield": 2.87,
     "dividendCycle": "QUARTERLY",
     "marketCap": 2000180000.0,
-    "volume": 362725,
+    "volume": 362737,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9439,7 +9419,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 9.1
+    "popularityScore": 8.9
   },
   {
     "ticker": "448730",
@@ -9459,7 +9439,27 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 9.0
+    "popularityScore": 8.8
+  },
+  {
+    "ticker": "MLPA",
+    "name": "Global X Mlp Etf",
+    "market": "US",
+    "price": 51.36,
+    "dpsTtm": 3.87,
+    "dividendYield": 7.56,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 2215600396.0,
+    "volume": 224883,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 8.8
   },
   {
     "ticker": "293180",
@@ -9479,7 +9479,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 8.3
+    "popularityScore": 8.2
   },
   {
     "ticker": "FNCL",
@@ -9490,7 +9490,7 @@
     "dividendYield": 1.75,
     "dividendCycle": "QUARTERLY",
     "marketCap": 2197650000.0,
-    "volume": 125956,
+    "volume": 126061,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9499,7 +9499,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 8.3
+    "popularityScore": 8.1
   },
   {
     "ticker": "0162M0",
@@ -9519,7 +9519,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 8.0
+    "popularityScore": 7.9
+  },
+  {
+    "ticker": "DIVI",
+    "name": "Franklin International Core Dividend Tilt Idx ETF",
+    "market": "US",
+    "price": 39.8,
+    "dpsTtm": 1.57,
+    "dividendYield": 3.97,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 2519340000.0,
+    "volume": 149641,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 7.8
   },
   {
     "ticker": "005810",
@@ -9539,27 +9559,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 7.9
-  },
-  {
-    "ticker": "DIVI",
-    "name": "Franklin International Core Dividend Tilt Idx ETF",
-    "market": "US",
-    "price": 39.8,
-    "dpsTtm": 1.57,
-    "dividendYield": 3.97,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 2519340000.0,
-    "volume": 149636,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 7.9
+    "popularityScore": 7.7
   },
   {
     "ticker": "0026S0",
@@ -9579,7 +9579,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 7.8
+    "popularityScore": 7.6
   },
   {
     "ticker": "AOK",
@@ -9590,7 +9590,7 @@
     "dividendYield": 3.6,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1056264000.0,
-    "volume": 1273548,
+    "volume": 1273552,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9599,7 +9599,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 7.8
+    "popularityScore": 7.6
   },
   {
     "ticker": "GOF",
@@ -9610,7 +9610,7 @@
     "dividendYield": 27.25,
     "dividendCycle": "MONTHLY",
     "marketCap": 1832271575.0,
-    "volume": 1601247,
+    "volume": 1601414,
     "isHighRisk": true,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9619,7 +9619,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 7.6
+    "popularityScore": 7.5
   },
   {
     "ticker": "001270",
@@ -9639,7 +9639,7 @@
     "assetType": "STOCK",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 7.0
+    "popularityScore": 6.9
   },
   {
     "ticker": "CLM",
@@ -9650,7 +9650,7 @@
     "dividendYield": 28.27,
     "dividendCycle": "MONTHLY",
     "marketCap": 1631994312.0,
-    "volume": 2159681,
+    "volume": 2181179,
     "isHighRisk": true,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9659,27 +9659,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 6.9
-  },
-  {
-    "ticker": "FSTA",
-    "name": "Fidelity MSCI Consumer Staples Index ETF",
-    "market": "US",
-    "price": 56.2,
-    "dpsTtm": 1.37,
-    "dividendYield": 2.47,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 1593270000.0,
-    "volume": 151003,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 6.0
+    "popularityScore": 6.7
   },
   {
     "ticker": "0016X0",
@@ -9699,7 +9679,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 5.9
+    "popularityScore": 5.8
+  },
+  {
+    "ticker": "FSTA",
+    "name": "Fidelity MSCI Consumer Staples Index ETF",
+    "market": "US",
+    "price": 56.2,
+    "dpsTtm": 1.37,
+    "dividendYield": 2.47,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 1593270000.0,
+    "volume": 151008,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 5.8
   },
   {
     "ticker": "DHS",
@@ -9710,7 +9710,7 @@
     "dividendYield": 3.53,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1872292500.0,
-    "volume": 43526,
+    "volume": 43549,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9719,7 +9719,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 5.6
+    "popularityScore": 5.4
   },
   {
     "ticker": "DES",
@@ -9730,7 +9730,7 @@
     "dividendYield": 2.56,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1918503000.0,
-    "volume": 117066,
+    "volume": 117068,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9739,7 +9739,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 5.4
+    "popularityScore": 5.3
   },
   {
     "ticker": "0060H0",
@@ -9759,7 +9759,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 5.3
+    "popularityScore": 5.2
   },
   {
     "ticker": "442570",
@@ -9779,7 +9779,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 5.0
+    "popularityScore": 4.9
   },
   {
     "ticker": "FGD",
@@ -9790,7 +9790,7 @@
     "dividendYield": 5.74,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1502530062.0,
-    "volume": 255190,
+    "volume": 255192,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9799,7 +9799,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 4.9
+    "popularityScore": 4.7
   },
   {
     "ticker": "480260",
@@ -9819,7 +9819,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 4.5
+    "popularityScore": 4.3
   },
   {
     "ticker": "451060",
@@ -9839,7 +9839,27 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 4.3
+    "popularityScore": 4.1
+  },
+  {
+    "ticker": "FREL",
+    "name": "Fidelity MSCI Real Estate Index ETF",
+    "market": "US",
+    "price": 28.89,
+    "dpsTtm": 0.95,
+    "dividendYield": 3.3,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 1411276500.0,
+    "volume": 314586,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 4.1
   },
   {
     "ticker": "RYLD",
@@ -9850,7 +9870,7 @@
     "dividendYield": 12.33,
     "dividendCycle": "MONTHLY",
     "marketCap": 1256393200.0,
-    "volume": 674923,
+    "volume": 674999,
     "isHighRisk": false,
     "expenseRatio": 0.6,
     "topHoldings": [
@@ -9863,27 +9883,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 4.3
-  },
-  {
-    "ticker": "FREL",
-    "name": "Fidelity MSCI Real Estate Index ETF",
-    "market": "US",
-    "price": 28.89,
-    "dpsTtm": 0.95,
-    "dividendYield": 3.3,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 1411276500.0,
-    "volume": 314532,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 4.2
+    "popularityScore": 4.1
   },
   {
     "ticker": "BST",
@@ -9894,7 +9894,7 @@
     "dividendYield": 6.88,
     "dividendCycle": "MONTHLY",
     "marketCap": 1531500038.0,
-    "volume": 99583,
+    "volume": 100079,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9903,7 +9903,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 4.0
+    "popularityScore": 3.7
   },
   {
     "ticker": "QDTE",
@@ -9914,7 +9914,7 @@
     "dividendYield": 44.85,
     "dividendCycle": "MONTHLY",
     "marketCap": 757836600.0,
-    "volume": 439591,
+    "volume": 445677,
     "isHighRisk": true,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9924,6 +9924,26 @@
     "isNewListing": false,
     "yieldBasis": "TTM",
     "popularityScore": 2.9
+  },
+  {
+    "ticker": "DGS",
+    "name": "WisdomTree Emerging Markets SmallCap Dividend Fund",
+    "market": "US",
+    "price": 56.65,
+    "dpsTtm": 2.38,
+    "dividendYield": 4.2,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 1495560000.0,
+    "volume": 65809,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 2.7
   },
   {
     "ticker": "439860",
@@ -9943,27 +9963,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 2.8
-  },
-  {
-    "ticker": "DGS",
-    "name": "WisdomTree Emerging Markets SmallCap Dividend Fund",
-    "market": "US",
-    "price": 56.65,
-    "dpsTtm": 2.38,
-    "dividendYield": 4.2,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 1495560000.0,
-    "volume": 65808,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 2.8
+    "popularityScore": 2.6
   },
   {
     "ticker": "PEY",
@@ -9974,7 +9974,7 @@
     "dividendYield": 4.71,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1070960368.0,
-    "volume": 271501,
+    "volume": 272437,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -9983,7 +9983,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 2.7
+    "popularityScore": 2.5
   },
   {
     "ticker": "RDIV",
@@ -9994,27 +9994,7 @@
     "dividendYield": 3.63,
     "dividendCycle": "QUARTERLY",
     "marketCap": 1466572800.0,
-    "volume": 62318,
-    "isHighRisk": false,
-    "expenseRatio": 0.25,
-    "topHoldings": [],
-    "topHoldingsAvailable": false,
-    "isEtf": true,
-    "assetType": "ETF",
-    "isNewListing": false,
-    "yieldBasis": "TTM",
-    "popularityScore": 2.4
-  },
-  {
-    "ticker": "SDIV",
-    "name": "Global X SuperDividend Etf",
-    "market": "US",
-    "price": 20.31,
-    "dpsTtm": 2.23,
-    "dividendYield": 11.06,
-    "dividendCycle": "QUARTERLY",
-    "marketCap": 954964258.0,
-    "volume": 328247,
+    "volume": 62321,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -10026,6 +10006,26 @@
     "popularityScore": 2.3
   },
   {
+    "ticker": "SDIV",
+    "name": "Global X SuperDividend Etf",
+    "market": "US",
+    "price": 20.31,
+    "dpsTtm": 2.23,
+    "dividendYield": 11.06,
+    "dividendCycle": "QUARTERLY",
+    "marketCap": 954964258.0,
+    "volume": 328912,
+    "isHighRisk": false,
+    "expenseRatio": 0.25,
+    "topHoldings": [],
+    "topHoldingsAvailable": false,
+    "isEtf": true,
+    "assetType": "ETF",
+    "isNewListing": false,
+    "yieldBasis": "TTM",
+    "popularityScore": 2.2
+  },
+  {
     "ticker": "CRF",
     "name": "Cornerstone Total Return Closed Fund",
     "market": "US",
@@ -10034,7 +10034,7 @@
     "dividendYield": 28.26,
     "dividendCycle": "MONTHLY",
     "marketCap": 857963288.0,
-    "volume": 1196848,
+    "volume": 1209945,
     "isHighRisk": true,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -10043,7 +10043,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 1.5
+    "popularityScore": 1.4
   },
   {
     "ticker": "DIV",
@@ -10054,7 +10054,7 @@
     "dividendYield": 7.03,
     "dividendCycle": "QUARTERLY",
     "marketCap": 735002100.0,
-    "volume": 265672,
+    "volume": 267222,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -10063,7 +10063,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 0.6
+    "popularityScore": 0.4
   },
   {
     "ticker": "454780",
@@ -10083,7 +10083,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 0.5
+    "popularityScore": 0.3
   },
   {
     "ticker": "PID",
@@ -10094,7 +10094,7 @@
     "dividendYield": 3.79,
     "dividendCycle": "QUARTERLY",
     "marketCap": 872302700.0,
-    "volume": 65292,
+    "volume": 65294,
     "isHighRisk": false,
     "expenseRatio": 0.25,
     "topHoldings": [],
@@ -10103,7 +10103,7 @@
     "assetType": "ETF",
     "isNewListing": false,
     "yieldBasis": "TTM",
-    "popularityScore": 0.3
+    "popularityScore": 0.2
   },
   {
     "ticker": "FEPI",
@@ -10114,7 +10114,7 @@
     "dividendYield": 27.73,
     "dividendCycle": "MONTHLY",
     "marketCap": 613887500.0,
-    "volume": 117953,
+    "volume": 121004,
     "isHighRisk": true,
     "expenseRatio": 0.25,
     "topHoldings": [],
